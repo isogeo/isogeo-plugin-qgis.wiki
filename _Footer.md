@@ -1,0 +1,1 @@
+[Isogeo](http://isogeo.com/)© - QGIS plugin documentation
