@@ -1,13 +1,11 @@
-# English
+### English
 
-## Installation
+* [[Classical installation]]
+* [[Features]]
+* [[FAQ]]
 
-## Usage
+### Français
 
-# Français
-
-## Installation
-
-* [Installation]]
-
-## Utilisation
+* [[Installation]]
+* [[Fonctionnalités]]
+* [[Questions fréquentes]]
