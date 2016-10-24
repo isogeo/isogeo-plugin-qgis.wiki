@@ -2,7 +2,7 @@
 
 ## Process ###
 
-1. Request your application credentials sendin a mail mail to [projets+qgis@isogeo.fr](mailto:projets+qgis@isogeo.fr?subject=[Plugin QGIS] Credentials request) specifiying which Isogeo workgroups are concerned;
+1. Request your application credentials sendin a mail mail to [projects+qgis@isogeo.com](mailto:projects+qgis@isogeo.com?subject=[Plugin QGIS] Credentials request);
 2. Once you got the answer, create a share to the application *QGIS Plugin* in the administration console on [APP](https://app.isogeo.com);
 
     ![Create and configure a share](../img/app_share_toPlugin.png)

@@ -1,2 +1,2 @@
-# Fonctionnalités
+# Frequently Asked Questions
 
