@@ -27,8 +27,8 @@ ___________
 
 Lors de la saisie de texte dans la barre de recherche et de l'action sur un filtre sémantique, le nombre de résultats attendus s'affiche dans le bouton orange.
 [capture]
-Au clic sur ce bouton, les résultats de la recherche sont affichés dans le tableau des résultats.
-Les résultats s’affichent 15 par 15. Pour chaque résultat, on trouve :
+Au clic sur ce bouton, les résultats de la recherche sont affichés dans le tableau des résultats, paginés de manière à ne jamais afficher plus de 15 résultats simultanément.
+Pour chaque résultat, on trouve :
 - le titre affecté à la fiche de métadonnée
 - la date de dernière modification de la donnée
 - une icône représentant son type de géométrie
