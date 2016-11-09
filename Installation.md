@@ -1,9 +1,6 @@
-# Installer le plugin QGIS en version de développement
+# Installer le plugin QGIS
 
-Toujours en phase de développement active, il est possible d'installer le plugin de deux façons différentes :
-
-* pour les utilisateurs standards, via le canal expérimental du gestionnaire d'extensions intégré à QGIS ;
-* pour les utilisateurs avancés, via le téléchargement du dépôt.
+Arrivé au terme de sa phase de développement active, le plugin peut dorénavant être téléchargé via le canal expérimental du gestionnaire d'extensions intégré à QGIS.
 
 ### Procédure ###
 
