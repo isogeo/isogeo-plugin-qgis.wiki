@@ -70,18 +70,18 @@ Pour ajouter une donnée à la carte, la colonne "Ajouter" liste les options pos
 - La donnée peut être ajoutée d'une seule manière. Auquel cas, la colonne "Ajouter" ne comprend qu'un bouton. Au clic, la donnée sera ajoutée à la carte
 - La donnée peut être ajoutée de plusieurs manières différentes. Auquel cas, la colonne "Ajouter" comprend une liste déroulante permettant à l'utilisateur de choisir entre les différentes options.
 
-#### Critères pour qu'une donnée soit ajoutable
+### Critères pour qu'une donnée soit ajoutable
 
-##### Formats supportés
+#### Formats supportés
 
-Fichiers au format vecteur 
+##### Fichiers au format vecteur 
 - DXF
 - DGN
 - Esri filegdb
 - Esri shapefile
 - MapInfo tab
 
-Fichiers au format raster
+##### Fichiers au format raster
 - ECW
 - Esri ascii grid
 - Geotiff
@@ -90,28 +90,28 @@ Fichiers au format raster
 - PNG
 - XYZ
 
-Données stockées en base de données
+##### Données stockées en base de données
 - Tables PostGIS
 
-Services géographiques
+##### Services géographiques
 - Web Map Service (WMS)
 - Web Feature Service (WFS)
 
-##### Autres conditions
+#### Autres conditions
 
-###### Conditions pour ajouter une table PostGIS
+##### Conditions pour ajouter une table PostGIS
 
 Une table PostGIS pourra être ajoutée par le plugin dans les conditions suivantes : 
 - La connexion à la base de données dans laquelle elle se trouve a été enregistrée dans QGIS
 - L’option “Enregistrer le nom d’utilisateur et le mot de passe” a été choisie
 - La fiche documentant la table PostGIS a été créée à partir du scan FME Isogeo. En créant une fiche manuellement dans app.isogeo.com, il est impossible de renseigner l’un des champs nécessaire à l’ajout de la table. 
 
-###### Conditions pour ajouter une donnée fichier
+##### Conditions pour ajouter une donnée fichier
 
 Le chemin vers la donnée doit être rempli dans le champs “Emplacement de la donnée” sur app.isogeo.com. 
 Ce chemin doit être accessible depuis le poste sur lequel le plugin se trouve
 
-###### Conditions pour ajouter une donnée via un service géographique
+##### Conditions pour ajouter une donnée via un service géographique
 
 Le plugin supporte les services renseignés sur la fiche via l’ancienne méthode (url saisie à la main dans les ressources de la fiche de métadonnées) ainsi que via la nouvelle méthode d’association (une des couches d’un service géographique a été associé dans app.isogeo.com à la fiche de métadonnées).
 
@@ -119,7 +119,7 @@ Si l’ancien système a été utilisé :
 - L’url doit contenir la base de l’url du service géographique
 - Elle doit également contenir le nom de la couche du service à afficher
 
-####### Note importante : 
+###### Note importante : 
 Si le titre de la couche comprend des caractères spéciaux ou des accents, il est possible que la couche ne puisse pas être affichée convenablement dans QGIS. Il s’agit d’un problème de l’API python du logiciel PyQGIS. 
 ### Consulter la fiche de métadonnée
 
