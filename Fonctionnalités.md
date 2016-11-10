@@ -1,5 +1,5 @@
 # Fonctionnalités
-
+[[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/app_share_toPlugin.png|alt=Screenshot: Create and configure a share]]
 ## Rechercher
 
 ### Recherche sémantique
