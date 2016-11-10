@@ -66,9 +66,12 @@ Les autres tris disponibles sont :
 ### Ajouter une donnée à la carte
 
 Pour ajouter une donnée à la carte, la colonne "Ajouter" liste les options possibles. Il y a plusieurs cas de figure :
-- La donnée ne peut pas être ajoutée : le fichier n'est pas disponible et il n'y a pas de services renseignés (ou ceux-ci sont mal renseignés)
-- La donnée peut être ajoutée d'une seule manière. Auquel cas, la colonne "Ajouter" ne comprend qu'un bouton. Au clic, la donnée sera ajoutée à la carte
+- La donnée ne peut pas être ajoutée : le fichier n'est pas disponible et il n'y a pas de services renseignés (ou ceux-ci sont mal renseignés).
+[Capture]
+- La donnée peut être ajoutée d'une seule manière. Auquel cas, la colonne "Ajouter" ne comprend qu'un bouton. Au clic, la donnée sera ajoutée à la carte.
+[Capture]
 - La donnée peut être ajoutée de plusieurs manières différentes. Auquel cas, la colonne "Ajouter" comprend une liste déroulante permettant à l'utilisateur de choisir entre les différentes options.
+[Capture]
 
 ### Critères pour qu'une donnée soit ajoutable
 
@@ -128,15 +131,29 @@ __________
 
 ## Fonctionnalités avancées
 
+### Enregistrer des recherches rapides
+
+Toute recherche, quelle que soit le nombre de filtres utilisés, peut être enregistrée sous un profil nommé. Une fois la recherche enregistrée, elle peut être exécutée sans avoir à agir sur les différents filtres.
+Pour enregistrer une recherche : 
+- Après avoir tapé du texte dans la barre de recherche et/ou agit sur les différents filtres, cliquer sur le bouton “enregistrer la recherche”.
+[Capture]
+- Lui donner un nom dans la fenêtre qui apparait
+[Capture]
+- Choisir la recherche enregistrée dans la liste déroulante pour exécuter la recherche rapidement
+[Capture]
+
 
 ### Sauvegarder la recherche par défaut
 
-
-### Enregistrer des recherches rapides
-
+Dans l'onglet "Paramètres", l’utilisateur peut paramétrer la recherche par défaut du plugin, à savoir la recherche qui s’exécute automatiquement au lancement du plugin. Par défaut, il s’agit d’une requête sans paramètres, renvoyant la totalité des données partagées avec le plugin.
+Toute recherche peut être enregistrée comme recherche par défaut, dans l’onglet “Option”.
+[Capture]
 
 ## Paramètres
 
 ### Changer les clés d'authentification
+
+Dans les paramètres, il est également possible de changer de compte, pour se connecter à une autre instance du plugin QGIS.
+[Capture]
 
 ### 
