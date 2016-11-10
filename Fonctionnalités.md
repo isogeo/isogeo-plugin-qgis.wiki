@@ -15,7 +15,7 @@ Les termes saisis sont recherchés au sein :
 #### Filtre par mot-clé
 
 Pour filtrer par mots-clés, cocher un ou plusieurs mots-clés dans la liste déroulante dédiée.
-[Capture]
+[[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/keywords.png|alt=Screenshot]]
 
 #### Filtre géographique
 
@@ -23,23 +23,23 @@ Pour filtrer les résultats sur une emprise géographique, choisir une modalité
 On y trouve les possibilités de filtrer sur : 
 - L'emprise actuelle de la carte
 - L'enveloppe convexe des couches actuellement affichées
-[Capture]
+[[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/geofiltre.png|alt=Screenshot]]
 
 Par défaut, le filtre géographique remonte toute les données qui intersectent l'emprise considérée. 
 Pour changer ce comportement, aller dans l'onglet "Paramètres", choisir un opérateur différent, puis relancer la recherche.
-[Capture]
+[[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/operator.png|alt=Screenshot]]
 
 #### Filtres 
 
 Tous les autres filtres sémantiques fonctionnent de la même manière (sélection d'une modalité dans une lite déroulante). La seule exception est le filtre sur les actions disponibles pour lequel les options souhaitées doivent être cochées.
-[Capture]
+[[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/actions.png|alt=Screenshot]]
 
 ___________
 
 ## Afficher les résultats
 
 Lors de la saisie de texte dans la barre de recherche et de l'action sur un filtre sémantique, le contenu des autres filtres se met à jour, et le nombre de résultats attendus s'affiche dans le bouton orange.
-[capture]
+[[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/showresultats.png|alt=Screenshot]]
 Au clic sur ce bouton, les résultats de la recherche sont affichés dans le tableau des résultats, paginés de manière à ne jamais afficher plus de 15 résultats simultanément.
 Pour chaque résultat, on trouve :
 - le titre affecté à la fiche de métadonnée
@@ -48,12 +48,11 @@ Pour chaque résultat, on trouve :
 - les modalités d'ajout disponibles pour cette donnée
 
 Deux boutons sont consacrés à la navigation entre les différentes pages de résultats
-[Capture]
+[[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/next_prev.png|alt=Screenshot]]
 
 ### Trier les résultats
 
 Une fois affichés, les résultats peuvent être triés.
-[Capture]
 Le tri par défaut est le tri par pertinence. Il s'agit du tri recommandé lors de recherche textuelle.
 Lorsqu'aucun texte n'est saisi dans la barre de recherche, les fiches ne peuvent pas être triées par pertinence, et le sont alors par date de création de la fiche de métadonnée. 
 Les autres tris disponibles sont : 
@@ -67,11 +66,11 @@ Les autres tris disponibles sont :
 
 Pour ajouter une donnée à la carte, la colonne "Ajouter" liste les options possibles. Il y a plusieurs cas de figure :
 - La donnée ne peut pas être ajoutée : le fichier n'est pas disponible et il n'y a pas de services renseignés (ou ceux-ci sont mal renseignés).
-[Capture]
+[[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/cant_add.png|alt=Screenshot]]
 - La donnée peut être ajoutée d'une seule manière. Auquel cas, la colonne "Ajouter" ne comprend qu'un bouton. Au clic, la donnée sera ajoutée à la carte.
-[Capture]
+[[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/button_add.png|alt=Screenshot]]
 - La donnée peut être ajoutée de plusieurs manières différentes. Auquel cas, la colonne "Ajouter" comprend une liste déroulante permettant à l'utilisateur de choisir entre les différentes options.
-[Capture]
+[[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/cbb_add.png|alt=Screenshot]]
 
 ### Critères pour qu'une donnée soit ajoutable
 
@@ -138,24 +137,24 @@ __________
 Toute recherche, quelle que soit le nombre de filtres utilisés, peut être enregistrée sous un profil nommé. Une fois la recherche enregistrée, elle peut être exécutée sans avoir à agir sur les différents filtres.
 Pour enregistrer une recherche : 
 - Après avoir tapé du texte dans la barre de recherche et/ou agit sur les différents filtres, cliquer sur le bouton “enregistrer la recherche”.
-[Capture]
+[[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/save.png|alt=Screenshot]]
 - Lui donner un nom dans la fenêtre qui apparait
-[Capture]
+[[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/name.png|alt=Screenshot]]
 - Choisir la recherche enregistrée dans la liste déroulante pour exécuter la recherche rapidement
-[Capture]
+[[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/quicksearch.png|alt=Screenshot]]
 
 
 ### Sauvegarder la recherche par défaut
 
 Dans l'onglet "Paramètres", l’utilisateur peut paramétrer la recherche par défaut du plugin, à savoir la recherche qui s’exécute automatiquement au lancement du plugin. Par défaut, il s’agit d’une requête sans paramètres, renvoyant la totalité des données partagées avec le plugin.
 Toute recherche peut être enregistrée comme recherche par défaut, dans l’onglet “Option”.
-[Capture]
+[[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/default.png|alt=Screenshot]]
 
 ## Paramètres
 
 ### Changer les clés d'authentification
 
 Dans les paramètres, il est également possible de changer de compte, pour se connecter à une autre instance du plugin QGIS.
-[Capture]
+[[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/changeuser.png|alt=Screenshot]]
 
 ### 
