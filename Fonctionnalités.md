@@ -124,8 +124,10 @@ Si l’ancien système a été utilisé :
 
 ###### Note importante : 
 Si le titre de la couche comprend des caractères spéciaux ou des accents, il est possible que la couche ne puisse pas être affichée convenablement dans QGIS. Il s’agit d’un problème de l’API python du logiciel PyQGIS. 
-### Consulter la fiche de métadonnée
 
+### Consulter la fiche de métadonnée
+Pour chaque résultat de recherche, la fiche de métadonnée complète peut être consultée au clic sur le titre.
+[Capture]
 
 __________
 
