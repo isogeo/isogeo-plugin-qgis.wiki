@@ -24,27 +24,27 @@ Il est possible d'installer le plugin de plusieurs façons différentes :
 
 5. Entrer les identifiants reçus par mail au premier lancement du plugin :
 
-    [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/ui_auth_prompt.png|alt=Screenshot: Prompt dialog to enter your application credentials]]
+    [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/ui_auth_prompt_fr.png|alt=Screenshot: Prompt dialog to enter your application credentials]]
 
 Voilà c'est fait !
 Bonnes recherches :)
 
 ### Utiliser la version bêta ###
 
-    1. Dans QGIS, ouvrir le Gestionnaire d'extensions : menu *Extension* > *Installer/Gérer les extensions...* ;
-    2. Dans *Paramètres*, activer les extensions expérimentales :
+1. Dans QGIS, ouvrir le Gestionnaire d'extensions : menu *Extension* > *Installer/Gérer les extensions...* ;
+2. Dans *Paramètres*, activer les extensions expérimentales :
 
-        [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/qgis_install_experimental_settings.png|alt=Screenshot: QGIS - Experimental extensions]]
+  [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/qgis_install_experimental_settings.png|alt=Screenshot: QGIS - Experimental extensions]]
 
-    3. Il est aussi recommandé d'activer les mises à jour à chaque démarrage ou au moins hebdomadaires.
-    4. Activer l'extension via le gestionnaire de plugins de QGIS.
+3. Il est aussi recommandé d'activer les mises à jour à chaque démarrage ou au moins hebdomadaires.
+4. Activer l'extension via le gestionnaire de plugins de QGIS.
 
 ### Utiliser la dernière version packagée ###
 
 Méthode pour les utilisateurs expérimentés :
 
-    1. Télécharger la [dernière version du plugin](https://github.com/isogeo/isogeo-plugin-qgis/releases) ;
-    2. Décompresser dans `C:\Users\%USERNAME%\.qgis2\python\plugins` pour Windows ou `/home/$USER/.qgis2/python/plugins` pour Ubuntu ;
+1. Télécharger la [dernière version du plugin](https://github.com/isogeo/isogeo-plugin-qgis/releases) ;
+2. Décompresser dans `C:\Users\%USERNAME%\.qgis2\python\plugins` pour Windows ou `/home/$USER/.qgis2/python/plugins` pour Ubuntu ;
 
 ### Utiliser la version en développement ###
 
