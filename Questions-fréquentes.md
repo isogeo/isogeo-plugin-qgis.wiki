@@ -11,7 +11,7 @@ Si vous obtenez un message d'erreur ou bien vous constatez un comportement anorm
 
   - ouvrir l'onglet paramètres et cliquer sur le bouton "Signaler un problème sur le bug tracker" :
 
-  [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/settings_resources_fr.png.png|alt=Screenshot: settings - report]]
+  [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/settings_resources_fr.png|alt=Screenshot: settings - report]]
 
   Joindre une capture de l'onglet de la fenêtre messages et *surtout le fichier log_isogeo_plugin.log* situé dans le dossier d'installation du plugin (`C:\Users\%USERNAME%\.qgis2\python\plugins` pour Windows ou `/home/$USER/.qgis2/python/plugins` pour Debian) :
 
