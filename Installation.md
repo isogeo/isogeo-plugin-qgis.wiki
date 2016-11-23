@@ -12,15 +12,15 @@ Il est possible d'installer le plugin de plusieurs façons différentes :
 
 2. Une fois la réponse reçue, créer un partage avec un ou plusieurs catalogues vers l'application *Plugin QGIS* dans l'administration des partages sur [APP](https://app.isogeo.com) ;
 
-    [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/app_share_toPlugin.png|alt=Screenshot: Create and configure a share]]
+    [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/app_share_toPlugin_fr.png|alt=Screenshot: Create and configure a share]]
 
 3. Dans QGIS, vérifier les paramètres réseau (proxy...) via le menu *Préférences* > *Options...* ;
 
-    [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/qgis_install_network.png|alt=Screenshot: Set network preferences]]
+    [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/qgis_install_network_fr.png|alt=Screenshot: Set network preferences]]
 
 4. Installer le plugin :
     
-    [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/qgis_install_extension.png|alt=Screenshot: Install Isogeo plugin]]
+    [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/qgis_install_extension_fr.png|alt=Screenshot: Install Isogeo plugin]]
 
 5. Entrer les identifiants reçus par mail au premier lancement du plugin :
 
@@ -34,7 +34,7 @@ Bonnes recherches :)
 1. Dans QGIS, ouvrir le Gestionnaire d'extensions : menu *Extension* > *Installer/Gérer les extensions...* ;
 2. Dans *Paramètres*, activer les extensions expérimentales :
 
-  [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/qgis_install_experimental_settings.png|alt=Screenshot: QGIS - Experimental extensions]]
+  [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/qgis_install_experimental_settings_fr.png|alt=Screenshot: QGIS - Experimental extensions]]
 
 3. Il est aussi recommandé d'activer les mises à jour à chaque démarrage ou au moins hebdomadaires.
 4. Activer l'extension via le gestionnaire de plugins de QGIS.
