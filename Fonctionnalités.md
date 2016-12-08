@@ -1,5 +1,42 @@
 # Fonctionnalités du plugin Isogeo pour QGIS
 
+## Table des matières
+
+<!-- toc -->
+
+- [Rechercher](#rechercher)
+  * [Recherche sémantique](#recherche-s%C3%A9mantique)
+  * [Utiliser les filtres contextuels](#utiliser-les-filtres-contextuels)
+    + [Filtre par mot-clé](#filtre-par-mot-cl%C3%A9)
+    + [Filtre géographique](#filtre-g%C3%A9ographique)
+    + [Filtres](#filtres)
+- [Afficher les résultats](#afficher-les-r%C3%A9sultats)
+  * [Trier les résultats](#trier-les-r%C3%A9sultats)
+  * [Ajouter une donnée à la carte](#ajouter-une-donn%C3%A9e-%C3%A0-la-carte)
+  * [Critères pour qu'une donnée soit ajoutable](#crit%C3%A8res-pour-quune-donn%C3%A9e-soit-ajoutable)
+    + [Formats supportés](#formats-support%C3%A9s)
+      - [Fichiers au format vecteur](#fichiers-au-format-vecteur)
+      - [Fichiers au format raster](#fichiers-au-format-raster)
+      - [Données stockées en base de données](#donn%C3%A9es-stock%C3%A9es-en-base-de-donn%C3%A9es)
+      - [Services géographiques](#services-g%C3%A9ographiques)
+    + [Autres conditions](#autres-conditions)
+      - [Conditions pour ajouter une table PostGIS](#conditions-pour-ajouter-une-table-postgis)
+      - [Conditions pour ajouter une donnée fichier](#conditions-pour-ajouter-une-donn%C3%A9e-fichier)
+      - [Conditions pour ajouter une donnée via un service géographique](#conditions-pour-ajouter-une-donn%C3%A9e-via-un-service-g%C3%A9ographique)
+        * [Note importante :](#note-importante-)
+  * [Consulter la fiche de métadonnée](#consulter-la-fiche-de-m%C3%A9tadonn%C3%A9e)
+- [Fonctionnalités avancées](#fonctionnalit%C3%A9s-avanc%C3%A9es)
+  * [Enregistrer des recherches rapides](#enregistrer-des-recherches-rapides)
+  * [Sauvegarder la recherche par défaut](#sauvegarder-la-recherche-par-d%C3%A9faut)
+- [Paramètres](#param%C3%A8tres)
+  * [Changer les clés d'authentification](#changer-les-cl%C3%A9s-dauthentification)
+  * [Consulter les groupes de travail alimentant le plugin](#consulter-les-groupes-de-travail-alimentant-le-plugin)
+
+<!-- tocstop -->
+
+_______
+
+
 ## Rechercher
 
 [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/ui_tabs_main_search_empty_fr.png|alt=Screenshot: Interface avec recherche vide]]

@@ -6,6 +6,8 @@ Il est possible d'installer le plugin de plusieurs façons différentes :
 * pour les aventuriers, via le canal expérimental du gestionnaire d'extensions intégré à QGIS ;
 * pour les experts, via le téléchargement du dépôt dans le dossier des plugins de QGIS.
 
+## Table des matières
+
 <!-- toc -->
 
 - [Procédure standard](#proc%C3%A9dure-standard)
@@ -15,7 +17,9 @@ Il est possible d'installer le plugin de plusieurs façons différentes :
 
 <!-- tocstop -->
 
-### Procédure standard ###
+_______
+
+## Procédure standard ##
 
 1. Demander l'accès en remplissant [ce formulaire](http://www.isogeo.com/fr/Plugin-QGIS/22) ;
 
@@ -38,7 +42,7 @@ Il est possible d'installer le plugin de plusieurs façons différentes :
 Voilà c'est fait !
 Bonnes recherches :)
 
-### Utiliser la version bêta ###
+## Utiliser la version bêta ##
 
 Pour les aventuriers :
 
@@ -50,14 +54,14 @@ Pour les aventuriers :
 3. Il est aussi recommandé d'activer les mises à jour à chaque démarrage ou au moins hebdomadaires.
 4. Activer l'extension via le gestionnaire de plugins de QGIS.
 
-### Utiliser la dernière version packagée ###
+## Utiliser la dernière version packagée ##
 
 Méthode pour les utilisateurs expérimentés :
 
 1. Télécharger la [dernière version du plugin](https://github.com/isogeo/isogeo-plugin-qgis/releases) ;
 2. Décompresser dans `C:\Users\%USERNAME%\.qgis2\python\plugins` pour Windows ou `/home/$USER/.qgis2/python/plugins` pour Ubuntu ;
 
-### Utiliser la version en développement ###
+## Utiliser la version en développement ##
 
 Méthode pour les développeurs :
 

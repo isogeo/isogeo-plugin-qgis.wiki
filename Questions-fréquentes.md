@@ -1,5 +1,19 @@
 # Questions fréquentes
 
+## Table des matières
+
+<!-- toc -->
+
+- [Comment signaler un comportement anormal ?](#comment-signaler-un-comportement-anormal-)
+- [Pourquoi n'y a t'il aucune donnée dans mon plugin ?](#pourquoi-ny-a-til-aucune-donn%C3%A9e-dans-mon-plugin-)
+- [Pourquoi aucun résultat n'est ajoutable ?](#pourquoi-aucun-r%C3%A9sultat-nest-ajoutable-)
+- [Pourquoi mon service WMS ne s'affiche pas alors que sa légende est bien présente ?](#pourquoi-mon-service-wms-ne-saffiche-pas-alors-que-sa-l%C3%A9gende-est-bien-pr%C3%A9sente-)
+- [L'ajout de donnée prend-il en compte les fichiers de symbologie (.qlr) ?](#lajout-de-donn%C3%A9e-prend-il-en-compte-les-fichiers-de-symbologie-qlr-)
+
+<!-- tocstop -->
+
+_______
+
 ## Comment signaler un comportement anormal ?
 
 Si vous obtenez un message d'erreur ou bien vous constatez un comportement anormal, voici la procédure à suivre :
