@@ -73,8 +73,8 @@ Deux boutons sont consacrés à la navigation entre les différentes pages de r�
 
 Une fois affichés, les résultats peuvent être triés.
 
-Le tri par défaut est le tri par pertinence. Il s'agit du tri recommandé lors de recherche textuelle.
-Lorsqu'aucun texte n'est saisi dans la barre de recherche, les fiches ne peuvent pas être triées par pertinence, et le sont alors par date de création de la fiche de métadonnée.
+Le tri par défaut est le tri par pertinence (voir [le détail du calcul du score](http://help.isogeo.com/fr/features/inventory/search.html#pertinence-)). Il s'agit du tri recommandé lors de recherche textuelle.
+Lorsqu'aucun texte n'est saisi dans la barre de recherche, le score de pertinence étant nul pour tous les résultats c'est alors le tri décroissant par date de création de la fiche de métadonnée qui est appliqué par défaut.
 
 Les autres tris disponibles sont : 
 
@@ -154,7 +154,7 @@ Ce chemin doit être accessible :
 
 Le plugin supporte les couches de services documentés automatiquement et associés aux métadonnées de données.  
 
-Consulter [l'aide en ligne au sujet du recensement automatisé des services et de l'association couche de service / donnée cataloguée](http://help.int.hq.isogeo.fr/fr/features/inventory/md_services/srv_intro.html).
+Consulter [l'aide en ligne au sujet du recensement automatisé des services et de l'association couche de service / donnée cataloguée](http://help.isogeo.com/fr/features/inventory/md_services/srv_intro.html).
 
 Il support également les URLs de couches de services renseignées manuellement dans la métadonnée. Si cette méthode (dépréciée) est utilisée :
 - L’url doit contenir la base de l’url du service géographique

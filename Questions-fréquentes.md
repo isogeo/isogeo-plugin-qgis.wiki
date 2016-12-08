@@ -7,7 +7,7 @@ Si vous obtenez un message d'erreur ou bien vous constatez un comportement anorm
   - vérifier dans cette documentation si par hasard rien ne correspond à une explication du comportement constaté ;)
   - regarder l'onglet dédié à isogeo dans la fenêtre des messages de QGIS :
 
-  [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/qgis_log_view_tab_isogeo.png|alt=Screenshot: QGIS message log - Isogeo tab]]
+  [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/qgis_log_view_tab_isogeo_fr.png|alt=Screenshot: QGIS message log - Isogeo tab]]
 
 Le problème persiste et signe ? Le (dys)fonctionnement est incompréhensible ?
 

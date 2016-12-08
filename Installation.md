@@ -3,8 +3,8 @@
 Il est possible d'installer le plugin de plusieurs façons différentes :
 
 * pour les utilisateurs standards, via le canal stable du gestionnaire d'extensions intégré à QGIS ;
-* pour les utilisateurs standards avaneturiers, via le canal expérimental du gestionnaire d'extensions intégré à QGIS ;
-* pour les utilisateurs avancés, via le téléchargement du dépôt dans le dossier des plugins de QGIS.
+* pour les aventuriers, via le canal expérimental du gestionnaire d'extensions intégré à QGIS ;
+* pour les experts, via le téléchargement du dépôt dans le dossier des plugins de QGIS.
 
 ### Procédure standard ###
 
@@ -31,6 +31,8 @@ Bonnes recherches :)
 
 ### Utiliser la version bêta ###
 
+Pour les aventuriers :
+
 1. Dans QGIS, ouvrir le Gestionnaire d'extensions : menu *Extension* > *Installer/Gérer les extensions...* ;
 2. Dans *Paramètres*, activer les extensions expérimentales :
 
@@ -48,11 +50,13 @@ Méthode pour les utilisateurs expérimentés :
 
 ### Utiliser la version en développement ###
 
-Méthode pour les utilisateurs avancés :
+Méthode pour les développeurs :
 
-Cloner le dépôt dans `C:\Users\%USERNAME%\.qgis2\python\plugins` pour Windows ou `/home/$USER/.qgis2/python/plugins` pour Ubuntu, en sépcifiant un nom de dossier **sans caractères spéciaux ni tiret** (contrairement au nom du dépôt) :
+Cloner le dépôt dans `C:\Users\%USERNAME%\.qgis2\python\plugins` pour Windows ou `/home/$USER/.qgis2/python/plugins` pour Ubuntu, en spécifiant un nom de dossier **sans caractères spéciaux ni tiret** (contrairement au nom du dépôt) :
 
 ```bash
 cd C:\Users\%USERNAME%\.qgis2\python\plugins
 git clone https://github.com/isogeo/isogeo-plugin-qgis.git isogeo_search_engine
 ```
+
+Il est aussi possible de cloner le dépôt dans n'importe quel dossier et d'ajouter son chemin à la variable d'environnement `QGIS_PLUGINPATH`.
