@@ -6,6 +6,15 @@ Il est possible d'installer le plugin de plusieurs façons différentes :
 * pour les aventuriers, via le canal expérimental du gestionnaire d'extensions intégré à QGIS ;
 * pour les experts, via le téléchargement du dépôt dans le dossier des plugins de QGIS.
 
+<!-- toc -->
+
+- [Procédure standard](#proc%C3%A9dure-standard)
+- [Utiliser la version bêta](#utiliser-la-version-b%C3%AAta)
+- [Utiliser la dernière version packagée](#utiliser-la-derni%C3%A8re-version-packag%C3%A9e)
+- [Utiliser la version en développement](#utiliser-la-version-en-d%C3%A9veloppement)
+
+<!-- tocstop -->
+
 ### Procédure standard ###
 
 1. Demander l'accès en remplissant [ce formulaire](http://www.isogeo.com/fr/Plugin-QGIS/22) ;
