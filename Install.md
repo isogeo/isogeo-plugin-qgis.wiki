@@ -10,6 +10,11 @@ There are different ways to install he plugin:
 
 <!-- toc -->
 
+- [Standard process](#standard-process)
+- [Use beta version](#use-beta-version)
+- [Use last packaged version](#use-last-packaged-version)
+- [Use development version](#use-development-version)
+
 <!-- tocstop -->
 
 _______
