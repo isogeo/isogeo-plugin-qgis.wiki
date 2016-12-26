@@ -4,6 +4,34 @@
 
 <!-- toc -->
 
+- [Search](#search)
+  * [Semantic search](#semantic-search)
+  * [Use contextual filters](#use-contextual-filters)
+    + [Filter by keyword](#filter-by-keyword)
+    + [Geographic filter](#geographic-filter)
+    + [Filters](#filters)
+- [Display and explore results](#display-and-explore-results)
+  * [Order results](#order-results)
+  * [Add data to the map canvas from the results](#add-data-to-the-map-canvas-from-the-results)
+  * [Criteria](#criteria)
+    + [Supported formats](#supported-formats)
+      - [Vector files](#vector-files)
+      - [Raster file](#raster-file)
+      - [Spatial databases](#spatial-databases)
+      - [Geographic webservices](#geographic-webservices)
+    + [Other conditions](#other-conditions)
+      - [Conditions to add a PostGIS table](#conditions-to-add-a-postgis-table)
+      - [Conditions to add a file](#conditions-to-add-a-file)
+      - [Conditions to add a geographic webservice](#conditions-to-add-a-geographic-webservice)
+        * [Important information](#important-information)
+  * [Display metadata](#display-metadata)
+- [Advanced features](#advanced-features)
+  * [Save quick searches](#save-quick-searches)
+  * [Save default search](#save-default-search)
+- [Settings](#settings)
+  * [Change authentication keys](#change-authentication-keys)
+  * [Get informations about share](#get-informations-about-share)
+
 <!-- tocstop -->
 
 _______
