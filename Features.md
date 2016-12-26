@@ -24,7 +24,7 @@ Metadata fields where terms are searched::
 - keywords
 - INSPIRE themes
 
-To know more about how does the Isogeo search engine works, [read the officiel online documentation](http://help.isogeo.com/en/features/inventory/search.html).
+To know more about how does the Isogeo search engine works, [read the official online documentation](http://help.isogeo.com/en/features/inventory/search.html).
 
 ### Use contextual filters
 
@@ -50,29 +50,30 @@ By default, the geographical filter give all data which intersect with the bound
 
 #### Filters 
 
-Tous les autres filtres sémantiques fonctionnent de la même manière (sélection d'une modalité dans une liste déroulante). La seule exception est le filtre sur les actions disponibles pour lequel les options souhaitées doivent être cochées.
+All others filters are operating the same way. The only exception is the filter on the available actions that need to be checked.
 
 [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/search_options_actions_en.png|alt=Screenshot]]
 
-Tous les filtres sont inter-dépendants (contextuels). Ainsi l'application d'un filtre fait évoluer les modalités disponibles dans toutes les listes déroulantes.
+Filters are contextualized: selecting one value update all drop-down lists.
+
 ___________
 
 ## Display and explore results
 
-Lors de la saisie de texte dans la barre de recherche et de l'action sur un filtre sémantique, le contenu des autres filtres se met à jour, et le nombre de résultats attendus s'affiche dans le bouton orange.
+When a search is made (search terms or filter used), the number of results is updated and displayed in the orange button.
 
 [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/search_results_show_en.png|alt=Screenshot]]
 
-Au clic sur ce bouton, les résultats de la recherche sont affichés dans le tableau des résultats, paginés de manière à ne jamais afficher plus de 15 résultats simultanément.
+Clicking on this button displays search results in the table, 15 per 15 (pagination).
 
-Pour chaque résultat, on trouve :
+For each result, are displayed:
 
-- le titre affecté à la fiche de métadonnée
-- la date de dernière modification de la donnée
-- une icône représentant son type de géométrie
-- les modalités d'ajout disponibles pour cette donnée
+- the metadata title
+- the last data update
+- the geometry type
+- available options to adda data to the map canvas (see below)
 
-Deux boutons sont consacrés à la navigation entre les différentes pages de résultats en bas du tableau :
+Two buttons allow navigation between different pages:
 
 [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/search_results_pagination_en.png|alt=Screenshot]]
 
@@ -80,7 +81,7 @@ Deux boutons sont consacrés à la navigation entre les différentes pages de r�
 
 Une fois affichés, les résultats peuvent être triés.
 
-Le tri par défaut est le tri par pertinence (voir [le détail du calcul du score](http://help.isogeo.com/fr/features/inventory/search.html#pertinence-)). Il s'agit du tri recommandé lors de recherche textuelle.
+Le tri par défaut est le tri par pertinence (voir [le détail du calcul du score](http://help.isogeo.com/en/features/inventory/search.html)). Il s'agit du tri recommandé lors de recherche textuelle.
 Lorsqu'aucun texte n'est saisi dans la barre de recherche, le score de pertinence étant nul pour tous les résultats c'est alors le tri décroissant par date de création de la fiche de métadonnée qui est appliqué par défaut.
 
 Les autres tris disponibles sont : 
