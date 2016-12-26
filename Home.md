@@ -2,7 +2,7 @@ Welcome to the isogeo-plugin-qgis wiki!
 
 ### English
 
-* [[Classical installation]]
+* [[Install]]
 * [[Features]]
 * [[FAQ]]
 
