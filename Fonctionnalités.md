@@ -193,7 +193,7 @@ Le plugin supporte les couches de services documentés automatiquement et associ
 
 Consulter [l'aide en ligne au sujet du recensement automatisé des services et de l'association couche de service / donnée cataloguée](http://help.isogeo.com/fr/features/inventory/md_services/srv_intro.html).
 
-Il support également les URLs de couches de services renseignées manuellement dans la métadonnée. Si cette méthode (dépréciée) est utilisée :
+Il supporte également les URLs de couches de services renseignées manuellement dans la métadonnée. Si cette méthode (dépréciée) est utilisée :
 - L’url doit contenir la base de l’url du service géographique
 - Elle doit également contenir le nom de la couche du service à afficher.
 
