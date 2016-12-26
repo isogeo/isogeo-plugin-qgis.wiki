@@ -107,38 +107,35 @@ Two buttons allow navigation between different pages:
 
 ### Order results
 
-Une fois affichés, les résultats peuvent être triés.
+One displaye, results can be ordered.
 
-Le tri par défaut est le tri par pertinence (voir [le détail du calcul du score](http://help.isogeo.com/en/features/inventory/search.html)). Il s'agit du tri recommandé lors de recherche textuelle.
-Lorsqu'aucun texte n'est saisi dans la barre de recherche, le score de pertinence étant nul pour tous les résultats c'est alors le tri décroissant par date de création de la fiche de métadonnée qui est appliqué par défaut.
+By default, results are ordered according to a relevance rank. Obviously, when there is not text in the search bar, the relevance is the same for all results which are ordered by descending metadata creation date.
 
-Les autres tris disponibles sont : 
+Others order options available:
 
-- Ordre alphabétique
-- Date de création de la métadonnée
-- Date de dernière modification de la métadonnée
-- Date de création de la donnée
-- Date de dernière modification de la donnée
+- Alphabetical
+- Metadata creation
+- Metadata last update
+- Data creation
+- Data last update
 
 ### Add data to the map canvas from the results
 
-Pour ajouter une donnée à la carte, la colonne "Ajouter" liste les options possibles.
+To add a data directly to the map canvas, let's take a look to the options available in the "Add" column:
 
-Il y a plusieurs cas de figure :
-
-- La donnée ne peut pas être ajoutée : le fichier n'est pas disponible et il n'y a pas de services renseignés (ou ceux-ci sont mal renseignés).
+- The dataset can't be added: file is not reachable and any correct webservice is linked.
 
 [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/search_results_addNot_en.png|alt=Screenshot]]
 
-- La donnée peut être ajoutée d'une seule manière. Auquel cas, la colonne "Ajouter" ne comprend qu'un bouton. Au clic, la donnée sera ajoutée à la carte.
+- The dataset can be added through only one way. The column "Add" is a button.
 
 [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/search_results_addOk_one_en.png|alt=Screenshot]]
 
-- La donnée peut être ajoutée de plusieurs manières différentes. Auquel cas, la colonne "Ajouter" comprend une liste déroulante permettant à l'utilisateur de choisir entre les différentes options.
+- The dataset can be added through different options. User choose its preferred option in the drop-down list.
 
 [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/search_results_add_OK_multi_en.png|alt=Screenshot]]
 
-### Criteria 
+### Criteria
 
 #### Supported formats
 
@@ -173,38 +170,33 @@ Il y a plusieurs cas de figure :
 
 ##### Conditions to add a PostGIS table
 
-Une table PostGIS pourra être ajoutée par le plugin dans les conditions suivantes : 
+A PostGIS table can be added if:
 
-- La connexion à la base de données dans laquelle elle se trouve a été enregistrée dans QGIS
-- L’option “Enregistrer le nom d’utilisateur et le mot de passe” a été choisie
-- La fiche documentant la table PostGIS a été créée à partir du scan FME Isogeo. En créant une fiche manuellement dans https://app.isogeo.com, il est impossible de renseigner le champ *name* nécessaire à l’ajout de la table.
+- the connection to the database has been already set in QGIS
+- the option "Save username and passwaord" has been choosen
+- the metadata has been created by the Isogeo Scan
 
 ##### Conditions to add a file
 
-Le chemin vers la donnée doit être rempli dans le champ *Emplacement de la donnée* sur https://app.isogeo.com. 
-Ce chemin doit être accessible :
-* par l'utilisateur ayant lancé QGIS (droits en lecture);
-* depuis le poste sur lequel le plugin se trouve (en local ou via le réseau local).
+Metadata field "Resource location " has to contain the absolute path to the datafile.
+
+This path must be reachable:
+* by the systme user who launched QGIS (read);
+* from the machine if the data is located on a local network.
 
 ##### Conditions to add a geographic webservice
 
-Le plugin supporte les couches de services documentés automatiquement et associés aux métadonnées de données.  
+Plugin supports webservices layers which have been associated to metadata.
 
-Consulter [l'aide en ligne au sujet du recensement automatisé des services et de l'association couche de service / donnée cataloguée](http://help.isogeo.com/fr/features/inventory/md_services/srv_intro.html).
-
-Il support également les URLs de couches de services renseignées manuellement dans la métadonnée. Si cette méthode (dépréciée) est utilisée :
-- L’url doit contenir la base de l’url du service géographique
-- Elle doit également contenir le nom de la couche du service à afficher.
-
-Consulter [l'aide en ligne sur les syntaxes de documentation manuelle des couches de services](http://help.isogeo.com/fr/features/publish/webservices.html).
+Manual URLs to the service layer (deprectaed method) are supported too. See the online [recommendations on URLs syntax](http://help.isogeo.com/en/features/publish/webservices.html).
 
 ###### Important information
 
-Si le titre de la couche comprend des caractères spéciaux ou des accents, il est possible que la couche ne puisse pas être affichée convenablement dans QGIS. Il s’agit d’un problème de gestion de l'encodage par l’API PyQGIS.
+Be careful, if service layer title, description or style name contains any special characters, it won't be possible to display it. It's a QGIS issue and related to a bad encoding management in PyQGIS.
 
 ### Display metadata
 
-Pour chaque résultat de recherche, la fiche de métadonnée complète peut être consultée au clic sur le titre.
+For each search result, complete metadata can be displayed clicking on the title (first column):
 
 [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/ui_detailed_metadata_en.png|alt=Screenshot]]
 
@@ -214,26 +206,26 @@ __________
 
 ### Save quick searches
 
-Toute recherche, quel que soit le nombre de filtres utilisés, peut être enregistrée sous un profil nommé. Une fois la recherche enregistrée, elle peut être exécutée sans avoir à agir sur les différents filtres.
-Pour enregistrer une recherche : 
+Every search can be saved as a quicksearch in order to be useed as a shortcut and earn time in regular usage.
 
-- Après avoir tapé du texte dans la barre de recherche et/ou agi sur les différents filtres, cliquer sur le bouton “Enregistrer la recherche”.
+The process is simple:
+
+- When search parameters are active (terms and/or filters), click on save button:
 
 [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/search_quicksearch_save_button_en.png|alt=Screenshot]]
 
-- Lui donner un nom dans la fenêtre qui apparait
+- Name it in the popup:
 
 [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/search_quicksearch_save_popup_en.png|alt=Screenshot]]
 
-- Choisir la recherche enregistrée dans la liste déroulante pour exécuter la recherche rapidement
+- Pick the wanted quicksearch from the drop-down list:
 
 [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/search_quicksearch_pick_en.png|alt=Screenshot]]
 
 
 ### Save default search
 
-Dans l'onglet "Paramètres", l’utilisateur peut configurer la recherche par défaut, à savoir la recherche qui s’exécute automatiquement au lancement du plugin. Par défaut, il s’agit d’une requête sans paramètres, renvoyant la totalité des données partagées avec le plugin.
-Toute recherche peut être enregistrée comme recherche par défaut, dans l’onglet “Option”.
+In the "Settings" tab, user can configure the default search, i.e. the search parameters applied systematically when the plugin starts. By default, it's an empty search containing every metadata shared to the plugin application.
 
 [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/settings_defaultSearch_en.png|alt=Screenshot]]
 
@@ -243,7 +235,7 @@ Toute recherche peut être enregistrée comme recherche par défaut, dans l’on
 
 ### Change authentication keys
 
-Dans les paramètres, il est également possible de changer de compte, pour se connecter à une autre instance du plugin QGIS.
+It's also possible to change API authentication keys.
 
 [[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/settings_switch_api_en.png|alt=Screenshot]]
 
