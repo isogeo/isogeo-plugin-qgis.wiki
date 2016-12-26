@@ -1,6 +1,6 @@
 ### English
 
-* [[Classical installation]]
+* [[Install]]
 * [[Features]]
 * [[FAQ]]
 
