@@ -167,8 +167,9 @@ Il y a plusieurs cas de figure :
 
 ##### Services géographiques
 
-- Web Map Service (WMS)
 - Web Feature Service (WFS)
+- Web Map Service (WMS)
+- Web Map Tile Service (WMTS)
 
 #### Autres conditions
 
