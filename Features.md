@@ -165,6 +165,7 @@ To add a data directly to the map canvas, let's take a look to the options avail
 
 - Web Feature Service (WFS)
 - Web Map Service (WMS)
+- Web Map Tile Service (WMTS)
 
 #### Other conditions
 
