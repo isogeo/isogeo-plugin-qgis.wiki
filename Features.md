@@ -199,7 +199,7 @@ Be careful, if service layer title, description or style name contains any speci
 
 For each search result, complete metadata can be displayed clicking on the title (first column):
 
-[[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/ui_detailed_metadata_en.png|alt=Screenshot]]
+[[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/ui_detailed_metadata_en_general.png|alt=Screenshot]]
 
 __________
 

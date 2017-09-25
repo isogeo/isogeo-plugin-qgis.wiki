@@ -208,7 +208,7 @@ Si le titre de la couche comprend des caractères spéciaux ou des accents, il e
 
 Pour chaque résultat de recherche, la fiche de métadonnée complète peut être consultée au clic sur le titre.
 
-[[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/ui_detailed_metadata_fr.png|alt=Screenshot]]
+[[https://github.com/isogeo/isogeo-plugin-qgis/blob/master/img/ui_detailed_metadata_fr_general.png|alt=Screenshot]]
 
 __________
 
