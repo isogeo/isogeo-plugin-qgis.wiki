@@ -1,14 +1,7 @@
-Welcome to the isogeo-plugin-qgis wiki!
-
 ### English
 
-* [[Install]]
-* [[Features]]
-* [[FAQ]]
+* [User documentation](https://isogeo.gitbooks.io/app-plugin-qgis/content/en)
 
 ### Français
 
-* [[Installation]]
-* [[Fonctionnalités]]
-* [[Questions fréquentes]]
-
+* [Installation](https://isogeo.gitbooks.io/app-plugin-qgis/content/fr)
