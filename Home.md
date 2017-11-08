@@ -4,4 +4,4 @@
 
 ### Français
 
-* [Installation](https://isogeo.gitbooks.io/app-plugin-qgis/content/fr)
+* [Documentation utilisateur](https://isogeo.gitbooks.io/app-plugin-qgis/content/fr)
