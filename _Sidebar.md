@@ -1,8 +1,8 @@
-## Doc utilisateur / User doc
+## Utilisateurs / Users
 
 * Français
 * English
 
-## Development guidelines
+## Developers
 
 * Migration QGIS 2 -> 3
