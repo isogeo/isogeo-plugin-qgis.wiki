@@ -1,1 +1,1 @@
-[Isogeo](http://isogeo.com/)© - QGIS plugin development wiki
+[Isogeo](https://www.isogeo.com/)© - Isogeo plugin for QGIS - wiki

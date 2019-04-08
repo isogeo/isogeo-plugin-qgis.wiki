@@ -1,5 +1,4 @@
-Journal de bord de la migration du plugin de QGIS 2 à QGIS 3
-=======
+# Journal de bord de la migration du plugin de QGIS 2 à QGIS 3
 
 ## Objectifs
 
@@ -11,6 +10,7 @@ Evaluer le travail à faire pour adapter le plugin pour la version 3 de QGIS à 
 * la [page du wiki de QGIS dédiée à la migration](https://github.com/qgis/QGIS/wiki/Plugin-migration-to-QGIS-3) : info minimale et que pour Debian ou des développeurs de QGIS (!=développeurs de plugnis pour QGIS)
 * le [billet de blog de GIS for Thought](https://gisforthought.com/updating-a-plugin-from-qgis-2-to-qgis-3/) : plus complet et orienté développeurs de plugins
 * le [tweet](https://twitter.com/geojulien/status/948547780531970048) de demadne d'informations
+* l'article http://www.opengis.ch/2018/04/13/porting-qgis-plugins-to-api-v3-strategy-and-tools/
 
 ---
 
@@ -29,7 +29,6 @@ Evaluer le travail à faire pour adapter le plugin pour la version 3 de QGIS à 
 
 ### Installer les prérequis
 
-
 1. Installer la version 3 de QGIS (en dév). Dans le shell OSGeo4W :
 
 	```cmd
@@ -44,5 +43,15 @@ Evaluer le travail à faire pour adapter le plugin pour la version 3 de QGIS à 
 
 	![](/img/migration/powershell_git.png)
 
-5. Une fois l'installation terminée, [télécharger les scripts de migration en cliquant ici](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/qgis/QGIS/tree/master/scripts).
+L5. Lancer l'installation
+
+### Installer pip
+
+Dans le shell OSGeo4W :
+
+```cmd
+python3 -m pip install -U pip setuptools wheel future qgis2to3
+python3 -m pip install pb_tool
+```
+
 

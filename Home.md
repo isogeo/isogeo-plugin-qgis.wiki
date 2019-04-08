@@ -1,7 +1,5 @@
-### English
+Welcome to the Isogeo plugin for QGIS developer wiki!
 
-* [User documentation](https://isogeo.gitbooks.io/app-plugin-qgis/content/en)
 
-### Français
-
-* [Documentation utilisateur](https://isogeo.gitbooks.io/app-plugin-qgis/content/fr)
+> Pour l'utilisation du plugin [consulter le manuel de l'utilisateur](http://help.isogeo.com/qgis/).
+> For plugin usage [see the user documentation](http://help.isogeo.com/qgis/).
