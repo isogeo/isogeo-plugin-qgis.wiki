@@ -69,6 +69,40 @@ A ne pas confondre avec les médias contenus dans le dossier `resources` utilis�
 
 Modules Python utilisés dans le projet.
 
+### `isogeo-pysdk`
+
+Contient le package [**isogeo-pysdk**](https://github.com/isogeo/isogeo-api-py-minsdk/tree/master) utilisé dans les fichiers `modules.tools.py` et `modules.metadata_display.py`.
+
+### `api.py`
+
+Contient la classe **IsogeoPlgApiMngr** utile pour s'authentifier auprès de l'API Isogeo et gérer les informations d'authentification fournies par l'utilisateur. Permet d'afficher le formulaire d'authentification et de vérifier la validité des informations renseignées par l'utilisateurs.
+
+Utilisée dans `.modules.metadata_display.py` et `.isogeo.py`.
+
+### `matadata_display.py`
+
+Contient la classe **MetadataDisplayer** utile pour afficher des fiches de métadonnées Isogeo dans l'environnement graphique de QGIS. Permet de mettre en forme, au sein d'une fenêtre indépendante, les informations contenues dans la réponse de l'API Isogeo suite à une requête portant sur une fiche de métadonnée.
+
+Utilisée dans `.isogeo.py`.
+
+### `results.py`
+
+Contient la classe **ResultsManager** utile pour lister sous forme de tableau les fiches de métadonnées retournées par l'API Isogeo suite à une requête. Le tableau contient des informations sur les fiches ainsi que des widgets permettant à l'utilisateur de consulter la fiche complète ou d'ajouter la couche correspondante au canevas cartographique de QGIS lorsque c'est possible.
+
+Utilisée dans `.isogeo.py`.
+
+### `tools.py`
+
+Contient la classe **IsogeoPlgTools** utile pour une certaine variété d'étapes de fonctionnement du plugin. Cette classe est utilisée dans le fonctionnement de toutes les autres classes du projet (hors dossier `ui`)
+
+Utilisée dans `.modules.api.py`, `.modules.results.py`, `.modules.url_builder.py`, `.modules.metadata_display.py`, et `.isogeo.py`.
+
+### `url_builder.py`
+
+Contient la classe **UrlBuilder** utile pour ajouter des couches décrites par une fiche de métadonnées dans le canevas cartographique de QGIS via une base de données PostGIS, un servie OGC ou un service ESRI.
+
+Utilisée dans `.modules.metadata_display.py`, `.modules.results.py` et `.isogeo.py`.
+
 ## Dossier `resources`
 
 Médias utilisés dans l'interface graphique. Ils sont référencés dans le fichier `resources.qrc` utilisé par Qt dans Qt Designer notamment et servant de base à la version compilée `resources.py`.
