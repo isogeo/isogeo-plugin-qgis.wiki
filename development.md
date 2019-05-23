@@ -38,7 +38,7 @@
 
             Les valeurs à inscrire dans le paramètre **"terminal.integrated.env.windows"** se trouvent dans la liste de variables d'environnement ainsi obtenue. Il est possible qu'elles ne diffèrent pas des valeurs initiales.
 
-    * Les trois paramètres suivant servent au fonctionnement de l'extension [PYQT Integration](https://marketplace.visualstudio.com/items?itemName=zhoufeng.pyqt-integration) qui facilite la compilation des fichier `.ui` d'interface graphique :
+    * Les trois paramètres suivants servent au fonctionnement de l'extension [PYQT Integration](https://marketplace.visualstudio.com/items?itemName=zhoufeng.pyqt-integration) qui facilite la compilation des fichiers `.ui` d'interface graphique par Qt5:
 
         * Paramètre **"pyqt-integration.qtdesigner.path"** : chemin absolu du fichier `qgis-ltr-designer.bat` se trouvant dans le dossier d'installation d'OSGeo4W (surement dans `OSGeo4W64/bin/`).
 
@@ -46,29 +46,18 @@
 
         * Paramètre **"pyqt-integration.pyrcc.cmd"** : chemin absolu du fichier `pyrcc5.bat` se trouvant dans le dossier d'installation d'OSGeo4W (surement dans `OSGeo4W64/apps/Python37/Scripts/`).
 
-    * Le paramètre **"python.pythonPath"** permet d'établir l'interpréteur Python utilisé par Visual Studio Code pour ce projet. Deux configurations sont possibles en modifiant le fichier `.vscode/settings.json`:
+    * Le paramètre **"python.pythonPath"** : chemin absolu du fichier `python-qgis-ltr.bat` se trouvant dans le dossier d'installation d'OSGeo4W (surement dans `OSGeo4W64/bin/`).
+    Établit l'interpréteur Python utilisé par Visual Studio Code pour ce projet. Permet d'avoir accès à l'autocomplétion sur les modules (qgis.core, qgis.utils, qgis.PyQt) installés avec OSGeo4W.
 
-        * Pour avoir accès à l'autocomplétion sur les modules qgis (qgis.core, qgis.utils, qgis.PyQt) installés avec OSGeo4w :
-
-            ``` json
-            //"python.pythonPath": "${workspaceFolder}/.venv_tests/Scripts/python.exe",
-            "python.pythonPath": "C:/OSGeo4W64/bin/python-qgis-ltr.bat",
-            ```
-
-            (option par défaut)
-
-        * Pour évoluer dans l'environnement virtuel précédemment créé (par exemple pour rédiger des tests unitaires) :
-
-            ``` json
-            "python.pythonPath": "${workspaceFolder}/.venv_tests/Scripts/python.exe",
-            //"python.pythonPath": "C:/OSGeo4W64/bin/python-qgis-ltr.bat",
-            ```
-
-5. Créer et activer l'environnement virtuel en exécutant les commandes suivantes dans le terminal powershell de VSCode :
+5. Créer l'environnement virtuel en exécutant la commande suivante dans le terminal powershell de VSCode :
 
     ``` powershell
     > python -m venv .venv_tests --system-site-packages
+    ```
 
+6. Activer l'environnement virtuel au besoin en exécutant la commande suivante dans le terminal powershell de VSCode :
+
+    ``` powershell
     > .\.venv_tests\Scripts\activate
     ```
 
