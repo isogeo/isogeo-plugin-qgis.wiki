@@ -46,6 +46,24 @@
 
         * Paramètre **"pyqt-integration.pyrcc.cmd"** : chemin absolu du fichier `pyrcc5.bat` se trouvant dans le dossier d'installation d'OSGeo4W (surement dans `OSGeo4W64/apps/Python37/Scripts/`).
 
+    * Le paramètre **"python.pythonPath"** permet d'établir l'interpréteur Python utilisé par Visual Studio Code pour ce projet. Deux configurations sont possibles en modifiant le fichier `.vscode/settings.json`:
+
+        * Pour avoir accès à l'autocomplétion sur les modules qgis (qgis.core, qgis.utils, qgis.PyQt) installés avec OSGeo4w :
+
+            ``` json
+            //"python.pythonPath": "${workspaceFolder}/.venv_tests/Scripts/python.exe",
+            "python.pythonPath": "C:/OSGeo4W64/bin/python-qgis-ltr.bat",
+            ```
+
+            (option par défaut)
+
+        * Pour évoluer dans l'environnement virtuel précédemment créé (par exemple pour rédiger des tests unitaires) :
+
+            ``` json
+            "python.pythonPath": "${workspaceFolder}/.venv_tests/Scripts/python.exe",
+            //"python.pythonPath": "C:/OSGeo4W64/bin/python-qgis-ltr.bat",
+            ```
+
 5. Créer et activer l'environnement virtuel en exécutant les commandes suivantes dans le terminal powershell de VSCode :
 
     ``` powershell
