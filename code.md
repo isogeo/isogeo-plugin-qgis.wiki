@@ -99,7 +99,7 @@ Utilisée dans `.modules.api.py`, `.modules.results.py`, `.modules.url_builder.p
 
 ### `url_builder.py`
 
-Contient la classe **UrlBuilder** utile pour ajouter des couches décrites par une fiche de métadonnées dans le canevas cartographique de QGIS via une base de données PostGIS, un servie OGC ou un service ESRI.
+Contient la classe **UrlBuilder** utile pour ajouter des couches décrites par une fiche de métadonnées dans le canevas cartographique de QGIS via une base de données PostGIS, un service OGC ou un service ESRI.
 
 Utilisée dans `.modules.metadata_display.py`, `.modules.results.py` et `.isogeo.py`.
 
