@@ -4,9 +4,9 @@
 
 1. Installer QGIS3 LTR avec OSGeo4W en suivant cette [documentation](https://www.giscourse.com/install-qgis-through-osgeo4w/).
 
-2. Cloner le dépôt GitHub du plugin en exécutant cette commande dans un terminal powershell.
+2. Cloner le dépôt GitHub du plugin en exécutant cette commande dans un terminal cmd.
 
-    ``` powershell
+    ``` cmd
     git clone https://github.com/isogeo/isogeo-plugin-qgis.git <futur/emplacement/du/depot> --branch <branche_a_cloner>
     ```
 
