@@ -4,6 +4,10 @@
 
 1. Installer QGIS3 LTR avec OSGeo4W en suivant cette [documentation](https://www.giscourse.com/install-qgis-through-osgeo4w/).
 
+  ```powershell
+  .\osgeo4w-setup-x86_64.exe --quiet-mode --download --no-desktop --advanced --arch x86_64 --autoaccept --packages qgis-ltr-full
+  ```
+
 2. Cloner le dépôt GitHub du plugin en exécutant cette commande dans un terminal cmd.
 
     ``` cmd
