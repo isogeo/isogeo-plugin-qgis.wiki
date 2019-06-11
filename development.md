@@ -2,10 +2,13 @@
 
 ## Environnement de développement dans QGIS3 pour Windows
 
-1. Installer QGIS3 LTR avec OSGeo4W en suivant cette [documentation](https://www.giscourse.com/install-qgis-through-osgeo4w/).
+1. Installer QGIS3 LTR avec OSGeo4W en suivant cette [documentation](https://www.giscourse.com/install-qgis-through-osgeo4w/). Ou lancer les commandes suivantes dans Powershell ([voir la doc officielle](https://trac.osgeo.org/osgeo4w/wiki/CommandLine)) après avoir télécharger l'installeur OSGeo4W :
 
   ```powershell
+  # pour télécharger les paquets
   .\osgeo4w-setup-x86_64.exe --quiet-mode --download --no-desktop --advanced --arch x86_64 --autoaccept --packages qgis-ltr-full
+  # lancer l'installation (sert aussi pour la mise à jour)
+  .\osgeo4w-setup-x86_64.exe --quiet-mode --delete-orphans --upgrade-also --no-desktop --advanced --arch x86_64 --autoaccept --packages qgis-ltr-full
   ```
 
 2. Cloner le dépôt GitHub du plugin en exécutant cette commande dans un terminal cmd.
