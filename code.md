@@ -109,7 +109,11 @@ Médias utilisés dans l'interface graphique. Ils sont référencés dans le fic
 
 ## Dossier `tests`
 
-Tests unitaires et leurs [fixtures](https://fr.wikipedia.org/wiki/Test_fixture).
+Contient :
+
+* Les tests unitaires et leurs [fixtures](https://fr.wikipedia.org/wiki/Test_fixture)
+
+* Le sous-dossier `dev` contenant des modules d'interface utilisateur fonctionnant avec PyQt pour interagir avec l'API Isogeo en lecture. Chaque module contient une documentation (fichier `doc.md`).
 
 ## Dossier `tools`
 
