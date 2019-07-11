@@ -144,6 +144,6 @@ Pour rendre le plugin compatible, il reste à modifier le code en adaptant l'uti
 
 TO DOC
 
-### Tester et documenter le plugin pour le rendre plus facil à maintenir
+### Tester et documenter le plugin pour le rendre plus facile à maintenir
 
 TO DOC
