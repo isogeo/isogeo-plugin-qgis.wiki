@@ -138,7 +138,7 @@ Pour rendre le plugin compatible, il reste à modifier le code en adaptant l'uti
 
 * Abondance de **log** ne nuit pas
 
-## Rendre le plugin plus facil à maintenir
+## Rendre le plugin plus facile à maintenir
 
 ### Modulariser le plugin pour le rendre plus performant
 
