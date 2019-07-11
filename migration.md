@@ -60,13 +60,13 @@ python3 -m pip install pb_tool
 
 **Faire la transition :**
 
-* de Python2 vers Python3 
+* de Python2 vers Python3
 * de PyQt4 vers PyQt5
 * de PyQGIS2 vers PyQGIS3
 
 ### Travail préliminaire
 
-Il s'agit des tâches à accomplir avant de pouvoir activer le plugin dans QGIS3.
+Il s'agit des tâches à accomplir avant de **pouvoir activer le plugin dans QGIS3**.
 
 #### 1- Rendre le plugin reconnaissable par QGIS3
 
@@ -120,16 +120,30 @@ Exemples :
 
 Il est nécessaire de recompiler les fichier `.ui` de l'interface pour obtenir des fichiers `.py` compatibles avec QGIS3. Pour ce faire, les commandes de compilation (voir [`make.bat`](https://github.com/isogeo/isogeo-plugin-qgis/blob/qgis3/make.bat)) doivent être adaptées. Il s'agit de faire appel aux outils de compilation de Qt5 (accessibles après avoir établi l'environnement de développement) afin d'obtenir des fichiers `.py` faisant appel à PyQt5.
 
-## Compatibilité
+### Compatibilité
 
-Une fois que les étapes précédentes ont été accomplies, l'interface utilisateur du plugin s'affiche dans QGIS3 mais le plugin ne fonctionne pas. La sollicitation des widgets entraîne des erreurs, souvent dues à une mauvaise utilisation des librairies (de PyQt5 et PyQGIS3 notamment). Dans le code, on fait encore appel à des modules/classes/méthodes modifiées, supprimées ou déplacées.
+Une fois que les étapes précédentes ont été accomplies, l'interface utilisateur du plugin s'affiche dans QGIS3 mais le plugin ne fonctionne pas. La sollicitation des widgets entraîne des erreurs, souvent dues à une mauvaise utilisation des librairies (de PyQt5 et PyQGIS3 notamment). 
 
-Pour rendre le plugin compatible, il reste à modifier le code en adaptant l'utilisation des librairies à leurs évolutions.
+Pour rendre le plugin compatible, il reste à modifier le code en adaptant l'utilisation des librairies à leurs évolutions. Pour ce faire :
 
-## Modulariser le plugin pour le rendre plus performant
+* Recourir sans modération aux **ressources en lignes** :
+  
+  * [documentation de PyQGIS3](https://qgis.org/pyqgis/3.4/index.html#) et [inventaires des breaks](https://qgis.org/api/api_break.html) entre les versions 2 et 3
+
+  * [documentations de Qt5](https://doc.qt.io/qt-5/classes.html) et de [PyQt5](https://www.riverbankcomputing.com/static/Docs/PyQt5/index.html)
+  
+  * [*quick tips* spécialisés](https://gis-ops.com/qgis-3-plugins-signals-slots/)
+
+* Faire des [**tests** en dehors de l'environnement de Qgis](https://github.com/isogeo/isogeo-plugin-qgis/issues/185) lorsque [c'est nécessaire](https://github.com/isogeo/isogeo-plugin-qgis/issues/184). Les modules présents dans `tests/dev` furent en partie développés pour tester l'utilisation de PyQt5.
+
+* Abondance de **log** ne nuit pas
+
+## Rendre le plugin plus facil à maintenir
+
+### Modulariser le plugin pour le rendre plus performant
 
 TO DOC
 
-## Tester et documenter le plugin pour le rendre plus facil à maintenir
+### Tester et documenter le plugin pour le rendre plus facil à maintenir
 
 TO DOC
