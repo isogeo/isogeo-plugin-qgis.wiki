@@ -13,7 +13,7 @@
 
 2. Cloner le dépôt GitHub du plugin en exécutant cette commande dans un terminal cmd.
 
-    ``` cmd
+    ```cmd
     git clone https://github.com/isogeo/isogeo-plugin-qgis.git <futur/emplacement/du/depot> --branch <branche_a_cloner>
     ```
 
@@ -26,7 +26,7 @@
     * Le paramètre **"terminal.integrated.env.windows"** permet de reproduire l'environnement de QGIS LTR, C'est une liste de couples "variable d'environnement":"valeur" dont il faut remplacer les valeurs par celles que l'on peut obtenir ainsi :
         1. Exécuter le fichier `python-qgis-ltr.bat` depuis l'invite de commande cmd (il se trouve sûrement dans `OSGeo4W64/bin/`) :
 
-            ``` cmd
+            ```cmd
             >cd OSGeo4W64\bin
 
             >python-qgis-ltr.bat
@@ -37,7 +37,7 @@
 
         2. Arrêter l'exécution de Python 3 et afficher l'environnement de QGIS3 LTR à l'aide de ces commandes :
 
-            ``` cmd
+            ```cmd
             >>> ^Z
 
             >set
@@ -58,13 +58,13 @@
 
 5. Créer l'environnement virtuel en exécutant la commande suivante dans le terminal powershell de VSCode :
 
-    ``` powershell
+    ```powershell
     > python -m venv .venv_tests --system-site-packages
     ```
 
 6. Activer l'environnement virtuel au besoin en exécutant la commande suivante dans le terminal powershell de VSCode :
 
-    ``` powershell
+    ```powershell
     > .\.venv_tests\Scripts\activate
     ```
 
