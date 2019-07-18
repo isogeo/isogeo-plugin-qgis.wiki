@@ -21,11 +21,11 @@ Evaluer le travail à faire pour adapter le plugin pour la version 3 de QGIS à 
 * Windows 10 64 bits
 * QGIS est installé avec l'installeur OSGeo4W de façon à disposer du de l'OSGeo shell
 
-	![](https://raw.githubusercontent.com/isogeo/isogeo-plugin-qgis/master/img/migration/osgeo4w_shell.png)
+    ![](_img_osgeo4w_shell.png)
 
 * les commandes globales sont lancées dans Powershell dans lequel Git ([télécharger ici pour Windows](https://git-scm.com/download/win)) est accessible :
 
-	![](https://raw.githubusercontent.com/isogeo/isogeo-plugin-qgis/master/img/migration/powershell_git.png)
+    ![](_img_powershell_git.png)
 
 **Consulter [Développement>Environnement](development) pour plus de détails.**
 
@@ -33,9 +33,9 @@ Evaluer le travail à faire pour adapter le plugin pour la version 3 de QGIS à 
 
 1. Installer la version 3 de QGIS (en dév). Dans le shell OSGeo4W :
 
-	```cmd
-	setup
-	```
+    ```cmd
+    setup
+    ```
 
 2. Sélectionner "Advanced Install" > 
 
@@ -43,7 +43,7 @@ Evaluer le travail à faire pour adapter le plugin pour la version 3 de QGIS à 
 
 4. Sélectionner le package Python future :
 
-	![](https://raw.githubusercontent.com/isogeo/isogeo-plugin-qgis/master/img/migration/install_future.png)
+    ![](_img_install_future.png)
 
 L5. Lancer l'installation
 
