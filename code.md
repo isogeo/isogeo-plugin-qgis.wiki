@@ -8,45 +8,45 @@ Configuration pour l'éditeur Visual Studio Code.
 
 Contient les fichiers créés durant l'uilisation du plugin. Notamment :
 
-### paths_cache.json
+- ### `paths_cache.json`
 
-Liste des chemins des dossiers qui ont été détectés comme inaccessibles lors de l'ajout à la carte. [Voir la documentation utilisateur](http://help.isogeo.com/qgis/fr/usage/display.html#add_criteria).
+    Liste des chemins des dossiers qui ont été détectés comme inaccessibles lors de l'ajout à la carte. [Voir la documentation utilisateur](http://help.isogeo.com/qgis/fr/usage/display.html#add_criteria).
 
-Structure :
+    Structure :
 
-```json
-[
-    "\\\\SIG\\Data\\SIG\\SIG_DATA_SERVICE\\DEMO\\Evenements\\GeoLittoral",
-    "tests/fixtures"
-]
-```
+    ```json
+    [
+        "\\\\SIG\\Data\\SIG\\SIG_DATA_SERVICE\\DEMO\\Evenements\\GeoLittoral",
+        "tests/fixtures"
+    ]
+    ```
 
-### quicksearches.json
+- ### `quicksearches.json`
 
-Liste des recherches rapides enregistrées par l'utilisateur. [Voir la documentation utilisateur](http://help.isogeo.com/qgis/fr/usage/advanced/quicksearch.html).
+    Liste des recherches rapides enregistrées par l'utilisateur. [Voir la documentation utilisateur](http://help.isogeo.com/qgis/fr/usage/advanced/quicksearch.html).
 
-Structure :
+    Structure :
 
-```json
-{
-    "_default": {
-        "contact": null,
-        "datatype": "type:dataset",
-        "favorite": null,
-        "format": null,
-        "geofilter": null,
-        "inspire": null,
-        "license": null,
-        "ob": "relevance",
-        "od": "desc",
-        "operation": "intersects",
-        "owner": null,
-        "srs": null,
-        "text": "",
-        "url": "https://v1.api.isogeo.com/resources/search?_limit=0&_offset=0"
+    ```json
+    {
+        "_default": {
+            "contact": null,
+            "datatype": "type:dataset",
+            "favorite": null,
+            "format": null,
+            "geofilter": null,
+            "inspire": null,
+            "license": null,
+            "ob": "relevance",
+            "od": "desc",
+            "operation": "intersects",
+            "owner": null,
+            "srs": null,
+            "text": "",
+            "url": "https://v1.api.isogeo.com/resources/search?_limit=0&_offset=0"
+        }
     }
-}
-```
+    ```
 
 ## Dossier `docs`
 
