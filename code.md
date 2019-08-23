@@ -69,11 +69,11 @@ A ne pas confondre avec les médias contenus dans le dossier `resources` utilis�
 
 Modules Python utilisés dans le projet.
 
-- ### `isogeo-pysdk`
+- ### sous-dossier `isogeo-pysdk`
 
     Contient le package [**isogeo-pysdk**](https://github.com/isogeo/isogeo-api-py-minsdk/tree/master) utilisé dans les fichiers `modules.tools.py` et `modules.metadata_display.py`.
 
-- ### `api` (#216)
+- ### sous-dossier `api` (#216)
 
   - #### `auth.py` (voir #177)
 
@@ -90,7 +90,7 @@ Modules Python utilisés dans le projet.
     Contient la classe **SharesParser** utilisée pour mettre en forme les informations renvoyées par l'API Isogeo en réponse à une requête concernant les partages de l'application.
     Importé dans `.isogeo.py`
 
-- ### `layer` (voir #211)
+- ### sous-dossier `layer` (voir #211)
 
   - #### `add_layer.py` (voir #178)
 
@@ -102,7 +102,7 @@ Modules Python utilisés dans le projet.
     Contient la classe **MetadataSynchronizer** utilisée pour remplir certains champs de la rubrique "Description" de l'onglet "QGIS Server" dans les propriétés d'une couche ajoutée via le plugin, à partir des la fiche de métadonnées correspond à cette couche.
     Importé dans `.modules/layer/add_layer.py`.
 
-- ### `results.py` (voir #212)
+- ### sous-dossier `results.py` (voir #212)
 
   - #### `display.py`
 
@@ -129,18 +129,17 @@ Modules Python utilisés dans le projet.
     Contient la classe **IsogeoPlgTools** utile pour une certaine variété d'étapes de fonctionnement du plugin. Cette classe est utilisée dans le fonctionnement de toutes les autres classes du projet (hors dossier `ui`)
     Importée dans `.isogeo.py`, `.modules/api/auth.py`, `.modules/api/shares.py`, `.modules/layer/add_layer.py`, `.modules/metadata_display.py`, `.modules/results/display.py`.
 
-
 ## Dossier `resources`
 
 Médias utilisés dans l'interface graphique. Ils sont référencés dans le fichier `resources.qrc` utilisé par Qt dans Qt Designer notamment et servant de base à la version compilée `resources.py`.
 
 ## Dossier `tests`
 
-Contient :
+- ### Les tests unitaires et leurs [fixtures](https://fr.wikipedia.org/wiki/Test_fixture)
 
-* Les tests unitaires et leurs [fixtures](https://fr.wikipedia.org/wiki/Test_fixture)
+- ### Le sous-dossier `dev`
 
-* Le sous-dossier `dev` contenant des modules d'interface utilisateur fonctionnant avec PyQt pour interagir avec l'API Isogeo en lecture. Chaque module contient une documentation (fichier `doc.md`).
+    contenant des modules d'interface utilisateur fonctionnant avec PyQt pour interagir avec l'API Isogeo en lecture. Chaque module contient une documentation (fichier `doc.md`).
 
 ## Dossier `tools`
 
