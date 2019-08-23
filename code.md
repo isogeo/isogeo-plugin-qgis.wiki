@@ -69,65 +69,65 @@ A ne pas confondre avec les médias contenus dans le dossier `resources` utilis�
 
 Modules Python utilisés dans le projet.
 
-### `isogeo-pysdk`
+- ### `isogeo-pysdk`
 
-Contient le package [**isogeo-pysdk**](https://github.com/isogeo/isogeo-api-py-minsdk/tree/master) utilisé dans les fichiers `modules.tools.py` et `modules.metadata_display.py`.
+    Contient le package [**isogeo-pysdk**](https://github.com/isogeo/isogeo-api-py-minsdk/tree/master) utilisé dans les fichiers `modules.tools.py` et `modules.metadata_display.py`.
 
-### `api` (voir #177 et #216)
+- ### `api` (#216)
 
-#### `auth.py`
+  - #### `auth.py` (voir #177)
 
-Contient la classe **Authenticator** utilisée pour gérer les informations d'authentification fournies par l'utilisateur. Permet d'afficher le formulaire d'authentification et de lancer la vérification des informations renseignées par l'utilisateurs.
-Importé dans `.isogeo.py`.
+    Contient la classe **Authenticator** utilisée pour gérer les informations d'authentification fournies par l'utilisateur. Permet d'afficher le formulaire d'authentification et de lancer la vérification des informations renseignées par l'utilisateurs.
+    Importé dans `.isogeo.py`.
 
-#### `request.py`
+  - #### `request.py` (voir #177)
 
-Contient la classe **ApiRequester** utilisée pour créer et envoyer des requêtes à l'API Isogeo et pour traiter ses réponses.
-Importé dans `.isogeo.py` et `.quick_search.py`
+    Contient la classe **ApiRequester** utilisée pour créer et envoyer des requêtes à l'API Isogeo et pour traiter ses réponses.
+    Importé dans `.isogeo.py` et `.quick_search.py`
 
-#### `shares.py` (voir #215)
+  - #### `shares.py` (voir #177 et #215)
 
-Contient la classe **SharesParser** utilisée pour mettre en forme les informations renvoyées par l'API Isogeo en réponse à une requête concernant les partages de l'application.
-Importé dans `.isogeo.py`
+    Contient la classe **SharesParser** utilisée pour mettre en forme les informations renvoyées par l'API Isogeo en réponse à une requête concernant les partages de l'application.
+    Importé dans `.isogeo.py`
 
-### `layer` (voir #211)
+- ### `layer` (voir #211)
 
-#### `add_layer.py` (voir #178)
+  - #### `add_layer.py` (voir #178)
 
-Contient la classe **LayerAdder** utilisée pour ajouter une couche au caneva cartographique de QGIS via différentes options : un fichier, une table PostGis, un service OGc ou un service ESRI.
-Importé dans `.modules/results/display.py`.
+    Contient la classe **LayerAdder** utilisée pour ajouter une couche au caneva cartographique de QGIS via différentes options : un fichier, une table PostGis, un service OGc ou un service ESRI.
+    Importé dans `.modules/results/display.py`.
 
-#### `metadata_sync.py` (voir #209)
+  - #### `metadata_sync.py` (voir #209)
 
-Contient la classe **MetadataSynchronizer** utilisée pour remplir certains champs de la rubrique "Description" de l'onglet "QGIS Server" dans les propriétés d'une couche ajoutée via le plugin, à partir des la fiche de métadonnées correspond à cette couche.
-Importé dans `.modules/layer/add_layer.py`.
+    Contient la classe **MetadataSynchronizer** utilisée pour remplir certains champs de la rubrique "Description" de l'onglet "QGIS Server" dans les propriétés d'une couche ajoutée via le plugin, à partir des la fiche de métadonnées correspond à cette couche.
+    Importé dans `.modules/layer/add_layer.py`.
 
-### `results.py` (voir #212)
+- ### `results.py` (voir #212)
 
-#### `display.py`
+  - #### `display.py`
 
-Contient la classe **ResultsManager** utilisée pour lister sous forme de tableau les fiches de métadonnées retournées par l'API Isogeo suite à une requête. Le tableau contient des informations sur les données décrites ainsi que des widgets permettant à l'utilisateur de consulter la fiche complète ou d'ajouter la couche correspondante au canevas cartographique de QGIS lorsque c'est possible.
-Utilisée dans `.isogeo.py`.
+    Contient la classe **ResultsManager** utilisée pour lister sous forme de tableau les fiches de métadonnées retournées par l'API Isogeo suite à une requête. Le tableau contient des informations sur les données décrites ainsi que des widgets permettant à l'utilisateur de consulter la fiche complète ou d'ajouter la couche correspondante au canevas cartographique de QGIS lorsque c'est possible.
+    Utilisée dans `.isogeo.py`.
 
-#### `cache.py` (voir #179)
+  - #### `cache.py` (voir #179)
 
-Contient la classe **CacheManager** utilisée pour gérer le cache des options d'ajout de couche au canevas.
-Utilisée dans `.modules/results/display.py`
+    Contient la classe **CacheManager** utilisée pour gérer le cache des options d'ajout de couche au canevas.
+    Utilisée dans `.modules/results/display.py`
 
-### `matadata_display.py`
+- ### `matadata_display.py`
 
-Contient la classe **MetadataDisplayer** utilisée pour afficher des fiches de métadonnées Isogeo dans l'environnement graphique de QGIS. Permet de mettre en forme, au sein d'une fenêtre indépendante, les informations contenues dans la réponse de l'API Isogeo suite à une requête portant sur une fiche de métadonnée.
-Importée dans `.isogeo.py`.
+    Contient la classe **MetadataDisplayer** utilisée pour afficher des fiches de métadonnées Isogeo dans l'environnement graphique de QGIS. Permet de mettre en forme, au sein d'une fenêtre indépendante, les informations contenues dans la réponse de l'API Isogeo suite à une requête portant sur une fiche de métadonnée.
+    Importée dans `.isogeo.py`.
 
-### `quick_search.py`
+- ### `quick_search.py`
 
-Contient la classe **QuickSearchManager** utilisée pour gérer l'enregistrement, le renommage et la suppression de recherches rapides.
-Importée dans `.isogeo.py`.
+    Contient la classe **QuickSearchManager** utilisée pour gérer l'enregistrement, le renommage et la suppression de recherches rapides.
+    Importée dans `.isogeo.py`.
 
-### `tools.py`
+- ### `tools.py`
 
-Contient la classe **IsogeoPlgTools** utile pour une certaine variété d'étapes de fonctionnement du plugin. Cette classe est utilisée dans le fonctionnement de toutes les autres classes du projet (hors dossier `ui`)
-Importée dans `.isogeo.py`, `.modules/api/auth.py`, `.modules/api/shares.py`, `.modules/layer/add_layer.py`, `.modules/metadata_display.py`, `.modules/results/display.py`.
+    Contient la classe **IsogeoPlgTools** utile pour une certaine variété d'étapes de fonctionnement du plugin. Cette classe est utilisée dans le fonctionnement de toutes les autres classes du projet (hors dossier `ui`)
+    Importée dans `.isogeo.py`, `.modules/api/auth.py`, `.modules/api/shares.py`, `.modules/layer/add_layer.py`, `.modules/metadata_display.py`, `.modules/results/display.py`.
 
 
 ## Dossier `resources`
