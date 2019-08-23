@@ -140,9 +140,15 @@ Pour rendre le plugin compatible, il reste à modifier le code en adaptant l'uti
 
 ## Rendre le plugin plus facile à maintenir
 
-### Modulariser le plugin pour le rendre plus performant
+### Modulariser le plugin étape par étape
 
-TO DOC
+#### [Modularisation 1 - ajout de couches, synchronisation des métadonnées, recherches rapides](https://github.com/isogeo/isogeo-plugin-qgis/pull/211)
+
+#### [Modularisation 2 - système de cache de l'ajout de couches](https://github.com/isogeo/isogeo-plugin-qgis/pull/212)
+
+#### [Modularisation 3 - intercations avec l'API Isogeo](https://github.com/isogeo/isogeo-plugin-qgis/pull/213)
+
+#### [Modularisation 4 - propriétés de l'application](https://github.com/isogeo/isogeo-plugin-qgis/pull/216)
 
 ### Tester et documenter le plugin pour le rendre plus facile à maintenir
 
