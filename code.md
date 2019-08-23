@@ -145,7 +145,9 @@ Médias utilisés dans l'interface graphique. Ils sont référencés dans le fic
 
 Scripts et utilitaires pour le développement :
 
-* `plugin_packager.py`: script Python qui nettoie les éventuels problèmes dans les fichiers XML d'interface Qt, récupère les fichiers utiles et les zippe en vue de la livraison d'une nouvelle version.
+- `plugin_packager.py`
+
+    Script Python qui nettoie les éventuels problèmes dans les fichiers XML d'interface Qt, récupère les fichiers utiles et les zippe en vue de la livraison d'une nouvelle version.
 
 ## Dossier `ui`
 
