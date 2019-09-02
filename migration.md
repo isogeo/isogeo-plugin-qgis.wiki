@@ -150,6 +150,8 @@ Pour rendre le plugin compatible, il reste à modifier le code en adaptant l'uti
 
 #### [Modularisation 4 - propriétés de l'application](https://github.com/isogeo/isogeo-plugin-qgis/pull/216)
 
+#### [Modularisation 5 - formulaire de recherche](https://github.com/isogeo/isogeo-plugin-qgis/pull/217)
+
 ### Tester et documenter le plugin pour le rendre plus facile à maintenir
 
 TO DOC

@@ -102,12 +102,12 @@ Modules Python utilisés dans le projet.
     Contient la classe **MetadataSynchronizer** utilisée pour remplir certains champs de la rubrique "Description" de l'onglet "QGIS Server" dans les propriétés d'une couche ajoutée via le plugin, à partir des la fiche de métadonnées correspond à cette couche.
     Importé dans `.modules/layer/add_layer.py`.
 
-- ### sous-dossier `results.py` (voir #212)
+- ### sous-dossier `results` (voir #212)
 
   - #### `display.py`
 
     Contient la classe **ResultsManager** utilisée pour lister sous forme de tableau les fiches de métadonnées retournées par l'API Isogeo suite à une requête. Le tableau contient des informations sur les données décrites ainsi que des widgets permettant à l'utilisateur de consulter la fiche complète ou d'ajouter la couche correspondante au canevas cartographique de QGIS lorsque c'est possible.
-    Utilisée dans `.isogeo.py`.
+    Utilisée dans `.modules/search_form.py`.
 
   - #### `cache.py` (voir #179)
 
@@ -119,15 +119,20 @@ Modules Python utilisés dans le projet.
     Contient la classe **MetadataDisplayer** utilisée pour afficher des fiches de métadonnées Isogeo dans l'environnement graphique de QGIS. Permet de mettre en forme, au sein d'une fenêtre indépendante, les informations contenues dans la réponse de l'API Isogeo suite à une requête portant sur une fiche de métadonnée.
     Importée dans `.isogeo.py`.
 
+- ### `search_form.py`
+
+    Contient la classe **SearchFormManager** utilisée pour gérer le formulaire de recherche : actualisation des widgets, affichage des résultats (via **ResultsManager**), enregistrement des paramètres sélectionnés par l'utilisateur.
+    Importée dans `.isogeo.py`.
+
 - ### `quick_search.py`
 
     Contient la classe **QuickSearchManager** utilisée pour gérer l'enregistrement, le renommage et la suppression de recherches rapides.
-    Importée dans `.isogeo.py`.
+    Importée dans `.modules/search_form.py`.
 
 - ### `tools.py`
 
     Contient la classe **IsogeoPlgTools** utile pour une certaine variété d'étapes de fonctionnement du plugin. Cette classe est utilisée dans le fonctionnement de toutes les autres classes du projet (hors dossier `ui`)
-    Importée dans `.isogeo.py`, `.modules/api/auth.py`, `.modules/api/shares.py`, `.modules/layer/add_layer.py`, `.modules/metadata_display.py`, `.modules/results/display.py`.
+    Importée dans `.isogeo.py`, `.modules/api/auth.py`, `.modules/api/shares.py`, `.modules/layer/add_layer.py`, `.modules/metadata_display.py`, `.modules/results/display.py`, `.modules/search_form.py`.
 
 ## Dossier `resources`
 
