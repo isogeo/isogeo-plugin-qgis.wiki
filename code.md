@@ -73,43 +73,43 @@ Modules Python utilisés dans le projet.
 
     Contient le package [**isogeo-pysdk**](https://github.com/isogeo/isogeo-api-py-minsdk/tree/master) utilisé dans les fichiers `modules.tools.py` et `modules.metadata_display.py`.
 
-- ### sous-dossier `api` (#216)
+- ### sous-dossier `api`
 
-  - #### `auth.py` (voir #177)
+  - #### `auth.py`
 
     Contient la classe **Authenticator** utilisée pour gérer les informations d'authentification fournies par l'utilisateur. Permet d'afficher le formulaire d'authentification et de lancer la vérification des informations renseignées par l'utilisateurs.
     Importé dans `.isogeo.py`.
 
-  - #### `request.py` (voir #177)
+  - #### `request.py`
 
     Contient la classe **ApiRequester** utilisée pour créer et envoyer des requêtes à l'API Isogeo et pour traiter ses réponses.
     Importé dans `.isogeo.py` et `.quick_search.py`
 
-  - #### `shares.py` (voir #177 et #215)
+  - #### `shares.py`
 
     Contient la classe **SharesParser** utilisée pour mettre en forme les informations renvoyées par l'API Isogeo en réponse à une requête concernant les partages de l'application.
     Importé dans `.isogeo.py`
 
-- ### sous-dossier `layer` (voir #211)
+- ### sous-dossier `layer`
 
-  - #### `add_layer.py` (voir #178)
+  - #### `add_layer.py`
 
     Contient la classe **LayerAdder** utilisée pour ajouter une couche au caneva cartographique de QGIS via différentes options : un fichier, une table PostGis, un service OGc ou un service ESRI.
     Importé dans `.modules/results/display.py`.
 
-  - #### `metadata_sync.py` (voir #209)
+  - #### `metadata_sync.py`
 
     Contient la classe **MetadataSynchronizer** utilisée pour remplir certains champs de la rubrique "Description" de l'onglet "QGIS Server" dans les propriétés d'une couche ajoutée via le plugin, à partir des la fiche de métadonnées correspond à cette couche.
     Importé dans `.modules/layer/add_layer.py`.
 
-- ### sous-dossier `results` (voir #212)
+- ### sous-dossier `results`
 
   - #### `display.py`
 
     Contient la classe **ResultsManager** utilisée pour lister sous forme de tableau les fiches de métadonnées retournées par l'API Isogeo suite à une requête. Le tableau contient des informations sur les données décrites ainsi que des widgets permettant à l'utilisateur de consulter la fiche complète ou d'ajouter la couche correspondante au canevas cartographique de QGIS lorsque c'est possible.
     Utilisée dans `.modules/search_form.py`.
 
-  - #### `cache.py` (voir #179)
+  - #### `cache.py`
 
     Contient la classe **CacheManager** utilisée pour gérer le cache des options d'ajout de couche au canevas.
     Utilisée dans `.modules/results/display.py`
