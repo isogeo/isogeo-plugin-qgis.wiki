@@ -28,3 +28,14 @@ Cette commande identifie et exécute les scripts Python de tests unitaires prés
 
 * `test_translations.py`
   Ce script teste la validité du fichier `isogeo_search_engine_fr.qm` utilisé pour la traduction de chaînes de caractères depuis l'anglais vers le français via la classe QTranslator.
+
+# Tests manuels
+
+Au cours du développement, il est parfois nécessaire de tester manuellement le comportement du plugin en utilisant ses fonctionnalités.
+
+## L'Authentification
+
+### Utilisation du script `modules/api/reset_qsettings.py`
+
+Ce script permet d'enlever le groupe "isogeo" des paramètres avancés de QGIS.
+Une fois que QGIS est lancé : Console Python > Afficher l'éditeur > Ouvrir le script... > indiquer l'emplacement du script `modules/api/reset_qsettings.py` > Exécuter le script.
