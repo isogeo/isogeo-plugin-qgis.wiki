@@ -38,7 +38,7 @@
 
 * basculer dans master et taguer le commit correspondant au merge de la PR "pre-release *version*" : 
 ```powershell  
-git tag -a 2.0.0-beta3 8329a6f82dcc36779000ee493cb51bb65dad1126 -m "Version 2.0.0-beta3"
+git tag -a 2.0.0-beta3 SHA -m "Version 2.0.0-beta3"
 ```
 * récupérer dans le CI la version packagée du commit tagé
 
