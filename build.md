@@ -22,8 +22,6 @@
 
  - [] vérifier le fichier `quicksearch.json`
 
- - [] vérifier que le zip ne contient pas de dossier vide
-
  - [] vérifier que le code est nettoyé des logs de dev
 
  - [] formater le code avec black
