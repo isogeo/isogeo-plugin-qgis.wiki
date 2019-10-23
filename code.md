@@ -90,7 +90,7 @@ Modules Python utilisés dans le projet.
     Contient la classe **SharesParser** utilisée pour mettre en forme les informations renvoyées par l'API Isogeo en réponse à une requête concernant les partages de l'application.
     Importé dans `.isogeo.py`
 
-  - #### `shares.py`
+  - #### `reset_qsettings.py`
 
     Un script à lancer depuis la console Python de QGIS afin de supprimer le groupe "Isogeo" des paramètres de QGIS. Dans ce groupe sont stockées les informations d'authentifications renseignées par l'utilisateur. Le supprimer est une étape nécessaire pour simuler une première utilisation du plugin. Ce script est donc utilisé dans le cadre de test portant sur l'authentification auprès de l'API Isogeo.
 
