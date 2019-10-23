@@ -26,7 +26,7 @@
 
  - [] corriger les erreurs indiquées par l'analyse statique
 
- - [] vérifier le fichier `quicksearch.json` dans la version packagée dans le CI
+ - [] vérifier le fichier `quicksearches.json` dans la version packagée dans le CI
 
  - [] modifier le `metadata.txt` pour indiquer la nouvelle version
 ```
