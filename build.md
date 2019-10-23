@@ -8,19 +8,17 @@
 
 ### Packager
 
-* merge les PR correspondantes à la nouvelle version dans master
+1. merge les PR correspondantes à la nouvelle version dans master
 
-* mettre à jour la branche [releasing](https://github.com/isogeo/isogeo-plugin-qgis/tree/releasing) depuis master :
+2. mettre à jour la branche [releasing](https://github.com/isogeo/isogeo-plugin-qgis/tree/releasing) depuis master :
  
   ```powershell
   git merge master
   ```
-* dans la branche [releasing](https://github.com/isogeo/isogeo-plugin-qgis/tree/releasing), effectuer les tâches de la check-list ci-dessous : 
+3. dans la branche [releasing](https://github.com/isogeo/isogeo-plugin-qgis/tree/releasing), effectuer les tâches de la check-list ci-dessous : 
 
 ```
  - [] vérifier les traductions
-
- - [] vérifier le fichier `quicksearch.json`
 
  - [] vérifier que le code est nettoyé des logs de dev
 
@@ -28,16 +26,18 @@
 
  - [] corriger les erreurs indiquée par l'analyse statique
 
+ - [] vérifier le fichier `quicksearch.json` dans la version packagée dans la CI
+
  - [] modifier le `metadata.txt` pour indiquer la nouvelle version
 ```
 
-* coller cette check-list dans la PR de releasing vers master
+4. coller cette check-list dans la PR de releasing vers master
 
-* récupérer le résultat de Packaging et tester l'installation via le zip, corriger si nécessaire
+5. récupérer le résultat de Packaging et tester l'installation via le zip, corriger si nécessaire
 
-* merge la PR de releasing vers master (si possible en mode squash) en la nommant "pre-release *version*"
+6. merge la PR de releasing vers master (si possible en mode squash) en la nommant "pre-release *version*"
 
-* basculer dans master et taguer le commit correspondant au merge de la PR "pre-release *version*" 
+7. basculer dans master et taguer le commit correspondant au merge de la PR "pre-release *version*" 
 
   Commande exemple dans un terminal git, où XXXXXX est la signature (hash) du commit :
 
@@ -46,15 +46,15 @@
   git push origin 2.0.0-beta3
   ```
 
-* récupérer dans le CI la version packagée du commit tagué
+8. récupérer dans le CI la version packagée du commit tagué
 
 ### Publier
 
-* se connecter avec le compte Isogeo sur le [dépôt en ligne des plugins QGIS Python](https://plugins.qgis.org/accounts/login/)
-* se rendre dans le [dépôt du plugin Isogeo](http://plugins.qgis.org/plugins/isogeo_search_engine/)
-* Manage > Add version > indiquer l'emplacement du zip packagé (récupéré pendant la dernière étape du packaging)
-* cocher la case "Experimental flag" s'il s'agit d'une beta
-* mettre le lien vers la release correspondante dans le changelog
-* cliquer sur save
+1. se connecter avec le compte Isogeo sur le [dépôt en ligne des plugins QGIS Python](https://plugins.qgis.org/accounts/login/)
+2. se rendre dans le [dépôt du plugin Isogeo](http://plugins.qgis.org/plugins/isogeo_search_engine/)
+3. Manage > Add version > indiquer l'emplacement du zip packagé (récupéré pendant la dernière étape du packaging)
+4. cocher la case "Experimental flag" s'il s'agit d'une beta
+5. mettre le lien vers la release correspondante dans le changelog
+6. cliquer sur save
 
 Attendre la confirmation par mail.
