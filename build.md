@@ -24,9 +24,9 @@
 
  - [] formater le code avec black
 
- - [] corriger les erreurs indiquée par l'analyse statique
+ - [] corriger les erreurs indiquées par l'analyse statique
 
- - [] vérifier le fichier `quicksearch.json` dans la version packagée dans la CI
+ - [] vérifier le fichier `quicksearch.json` dans la version packagée dans le CI
 
  - [] modifier le `metadata.txt` pour indiquer la nouvelle version
 ```
