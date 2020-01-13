@@ -2,34 +2,54 @@
 
 ## Build
 
-> TO DOC
+Chaque commit publié sur master ou sur une branche concernée par une pull request vers master, déclenche l'intégration continue sur Azure DevOps.
+
+- Le fichier `azure-pipelines.yml` permet de configurer la mise en forme du code, la compilation de l'interface graphique et le packaging (via [`plugin_packager.py`](tools_dir)) dans un [pipe Azure](https://dev.azure.com/isogeo/Plugin%20QGIS/_build?definitionId=13&_a=summary).
+
+- Le fichier `.travis.yml` permet de configurer les tests de déploiement du plugin (packaging et installation) avec [Travis CI](https://travis-ci.org/isogeo/isogeo-plugin-qgis?utm_medium=notification). L'environnement de tests (versions de QGIS et de Python) doit être mise à jour au fil de l'évolution du plugin en modifiant ce script.
+  par exemple :
+  
+  ```yaml
+  matrix:
+    - QGIS_VERSION_TAG=release-3_4
+  ```
+
+  deviendra
+
+  ```yaml
+  python:
+   - QGIS_VERSION_TAG=release-3_10
+  ```
 
 ## Deploy
+
+Chaque commit publié sur master et étiqueté (tagged), déclenche l'intégration et le déploiement continus depuis Azure DevOps. En plus des taches listées précédemment, le fichier `azure-pipelines.yml` permet alors la création d'une [*GitHub Release*](https://github.com/isogeo/isogeo-plugin-qgis/releases) dans ce dépôt.
 
 ### Packager
 
 1. merge les PR correspondantes à la nouvelle version dans master
 
 2. mettre à jour la branche [releasing](https://github.com/isogeo/isogeo-plugin-qgis/tree/releasing) depuis master :
- 
+
   ```powershell
   git merge master
   ```
-3. dans la branche [releasing](https://github.com/isogeo/isogeo-plugin-qgis/tree/releasing), effectuer les tâches de la check-list ci-dessous : 
 
-```
- - [] vérifier les traductions
+3. dans la branche [releasing](https://github.com/isogeo/isogeo-plugin-qgis/tree/releasing), effectuer les tâches de la check-list ci-dessous :
 
- - [] vérifier que le code est nettoyé des logs de dev
+  ```markdown
+  - [] vérifier les traductions
 
- - [] formater le code avec black
+  - [] vérifier que le code est nettoyé des logs de dev
 
- - [] corriger les erreurs indiquées par l'analyse statique
+  - [] formater le code avec black
 
- - [] vérifier le fichier `quicksearches.json` dans la version packagée dans le CI
+  - [] corriger les erreurs indiquées par l'analyse statique
 
- - [] modifier le `metadata.txt` pour indiquer la nouvelle version
-```
+  - [] vérifier le fichier `quicksearches.json` dans la version packagée dans le CI
+
+  - [] modifier le `metadata.txt` pour indiquer la nouvelle version
+  ```
 
 4. coller cette check-list dans la PR de releasing vers master
 
@@ -37,7 +57,7 @@
 
 6. merge la PR de releasing vers master (si possible en mode squash) en la nommant "pre-release *version*"
 
-7. basculer dans master et taguer le commit correspondant au merge de la PR "pre-release *version*" 
+7. basculer dans master et taguer le commit correspondant au merge de la PR "pre-release *version*"
 
   Commande exemple dans un terminal git, où XXXXXX est la signature (hash) du commit :
 
