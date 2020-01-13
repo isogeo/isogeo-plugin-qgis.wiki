@@ -17,7 +17,7 @@ Chaque commit publié sur master ou sur une branche concernée par une pull requ
   deviendra
 
   ```yaml
-  python:
+  matrix:
    - QGIS_VERSION_TAG=release-3_10
   ```
 
