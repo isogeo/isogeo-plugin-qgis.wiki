@@ -21,6 +21,7 @@
   - [tests](tests_dir)
   - [tools](tools_dir)
   - [ui](ui_dir)
+  - [pour le déploiement](deployment_files)
 - [Build et déploiement](build)
 - [Tests](tests)
 
