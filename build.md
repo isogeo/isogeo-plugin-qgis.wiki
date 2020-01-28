@@ -39,15 +39,10 @@ Chaque commit publié sur master et étiqueté (tagged), déclenche l'intégrati
 
   ```markdown
   - [] vérifier les traductions
-
   - [] vérifier que le code est nettoyé des logs de dev
-
   - [] formater le code avec black
-
   - [] corriger les erreurs indiquées par l'analyse statique
-
   - [] vérifier le fichier `quicksearches.json` dans la version packagée dans le CI
-
   - [] modifier le `metadata.txt` pour indiquer la nouvelle version
   ```
 
