@@ -17,7 +17,7 @@ Le projet ["Roadmap"](https://github.com/isogeo/isogeo-plugin-qgis/projects/1) p
 * **Done** contient les issues traitées mais pas encore déployées.
 * **Delivered (QA)** contient les issues dont le résultat du traitement est prêts pour la recette par un membre de l'équipe Isogeo.
 * **Checked (recette)** contient les issues qui ont été recettée est validées par un membre de l'équipe Isogeo.
-* **Delivered (Production)** contient les issues déployées en production (une nouvelle version a été publiée) qui peuvent par conséquent être fermées.
+* **Delivered (production)** contient les issues déployées en production (une nouvelle version a été publiée) qui peuvent par conséquent être fermées.
 
 ## Validation de la qualité
 
@@ -32,6 +32,6 @@ Avant d'être publiées, les évolutions apportées par un développeur doivent 
 
 Il suffit ensuite d'[installer le plugin QGIS à partir de ce fichier `.zip`](http://help.isogeo.com/qgis/fr/appendices/use_cases.html) pour pouvoir tester les dernières évolutions.
 
-Si l'évolution est validée pendant la recette, l'issue correspondante devra être déplacée dans la colonne **Checked (recette)** par le collaborateur. Le développeur devra ensuite la déplacer dans la colonne **Delivered (Production)** une fois que la nouvelle version du plugin aura été publiée avant de fermer l'issue.
+Si l'évolution est validée pendant la recette, l'issue correspondante devra être déplacée dans la colonne **Checked (recette)** par le collaborateur. Le développeur devra ensuite la déplacer dans la colonne **Delivered (production)** une fois que la nouvelle version du plugin aura été publiée avant de fermer l'issue.
 
 Si l'évolution n'est pas validée pendant la recette, le colaborateur devra indiquer ses remarques sous forme de commentaires dans l'issue correspondante. Il devra ensuite la remettre dans la colonne **In Progress** pour signaler au développeur qu'elle nécessite une autre phase de développement.
