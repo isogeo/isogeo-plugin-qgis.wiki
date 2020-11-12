@@ -21,6 +21,17 @@ Le projet ["Roadmap"](https://github.com/isogeo/isogeo-plugin-qgis/projects/1) p
 
 ## Validation de la qualité
 
-Avant d'être publiées, les améliorations/corrections/évolutions apportées par un développeur doivent être "recettées" par un de ses collaborateurs. pour procéder à la recette des issues placées dans la colonne **Delivered (QA)** de la ["Roadmap"](https://github.com/isogeo/isogeo-plugin-qgis/projects/1), ce collaborateur doit tester la dernière version packagée du plugin. Il s'agit d'un fichier `.zip` accessible depuis la [Pipeline Azure DevOps du plugin QGIS Isogeo](https://dev.azure.com/isogeo/Plugin%20QGIS/_build?definitionId=13). Pour y accéder : 
+Avant d'être publiées, les évolutions apportées par un développeur doivent être "recettées" par un de ses collaborateurs. pour procéder à la recette des issues placées dans la colonne **Delivered (QA)** de la ["Roadmap"](https://github.com/isogeo/isogeo-plugin-qgis/projects/1), ce collaborateur doit tester la dernière version packagée du plugin. Il s'agit d'un fichier `.zip` accessible depuis la [Pipeline Azure DevOps du plugin QGIS Isogeo](https://dev.azure.com/isogeo/Plugin%20QGIS/_build?definitionId=13). Pour y accéder :
 
+1. Se rendre dans le dernier run de la pipeline :
+  ![](_img_ADO_pipelie_runs.png)
+2. Accéder aux "artifacts" générés pendant ce run :
+  ![](_img_ADO_pipelie_lastrun_artifacts.png)
+3. Téléchargr le fichier `isogeo_search_engine.zip` contenu dans l'artifact "PAKCAGE_master_..." :
+  ![](_img_ADO_pipelie_lastrun_artifacts_download.png)
 
+Il suffit ensuite d'[installer le plugin QGIS à partir de ce fichier `.zip`](http://help.isogeo.com/qgis/fr/appendices/use_cases.html) pour pouvoir tester les dernières évolutions.
+
+Si l'évolution est validée pendant la recette, l'issue correspondante devra être déplacée dans la colonne **Checked (recette)** par le collaborateur. Le développeur devra ensuite la déplacer dans la colonne **Delivered (Production)** une fois que la nouvelle version du plugin aura été publiée avant de fermer l'issue.
+
+Si l'évolution n'est pas validée pendant la recette, le colaborateur devra indiquer ses remarques sous forme de commentaires dans l'issue correspondante. Il devra ensuite la remettre dans la colonne **In Progress** pour signaler au développeur qu'elle nécessite une autre phase de développement.
