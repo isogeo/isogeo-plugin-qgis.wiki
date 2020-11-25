@@ -19,14 +19,14 @@ Le processus de recette est décrit [ici](http://help.isogeo.com/development-gui
 
 Dans le cas du plugin QGIS, la QA correspond à la dernière version packagée du plugin. Il s'agit d'un fichier `.zip` accessible depuis la [Pipeline Azure DevOps du plugin QGIS Isogeo](https://dev.azure.com/isogeo/Plugin%20QGIS/_build?definitionId=13). Pour y accéder :
 
-1. Cliquer la ligne correspondant au dernier run de la pipeline (la première ligne du tableau):
+1. Cliquer sur la ligne correspondant au dernier run de la pipeline (la première ligne du tableau) :
   ![](_img_ADO_pipelie_runs.png)
 2. Accéder aux "artifacts" générés pendant ce run :
   ![](_img_ADO_pipelie_lastrun_artifacts.png)
 3. Téléchargr le fichier `isogeo_search_engine.zip` contenu dans l'artifact "PAKCAGE_master_..." :
   ![](_img_ADO_pipelie_lastrun_artifacts_download.png)
 
-Il suffit ensuite d'[installer le plugin QGIS à partir de ce fichier `.zip`](http://help.isogeo.com/qgis/fr/appendices/use_cases.html) pour pouvoir tester les dernières évolutions.
+Il suffit ensuite d'[installer le plugin QGIS à partir du fichier `isogeo_search_engine.zip`](http://help.isogeo.com/qgis/fr/appendices/use_cases.html).
 
 ### Environnement de recette
 
