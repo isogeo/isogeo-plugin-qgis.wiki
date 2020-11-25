@@ -11,7 +11,13 @@ Le projet ["Roadmap"](https://github.com/isogeo/isogeo-plugin-qgis/projects/1) p
 
 ## Validation de la qualité
 
-Le processus de recette est décrit [ici](http://help.isogeo.com/development-guidelines/methodology/product_management/). Dans le cas du plugin QGIS, la QA correspond à la dernière version packagée du plugin. Il s'agit d'un fichier `.zip` accessible depuis la [Pipeline Azure DevOps du plugin QGIS Isogeo](https://dev.azure.com/isogeo/Plugin%20QGIS/_build?definitionId=13). Pour y accéder :
+### Déroulé de la recette
+
+Le processus de recette est décrit [ici](http://help.isogeo.com/development-guidelines/methodology/product_management/).
+
+### Accéder à la "QA"
+
+Dans le cas du plugin QGIS, la QA correspond à la dernière version packagée du plugin. Il s'agit d'un fichier `.zip` accessible depuis la [Pipeline Azure DevOps du plugin QGIS Isogeo](https://dev.azure.com/isogeo/Plugin%20QGIS/_build?definitionId=13). Pour y accéder :
 
 1. Se rendre dans le dernier run de la pipeline :
   ![](_img_ADO_pipelie_runs.png)
@@ -21,3 +27,7 @@ Le processus de recette est décrit [ici](http://help.isogeo.com/development-gui
   ![](_img_ADO_pipelie_lastrun_artifacts_download.png)
 
 Il suffit ensuite d'[installer le plugin QGIS à partir de ce fichier `.zip`](http://help.isogeo.com/qgis/fr/appendices/use_cases.html) pour pouvoir tester les dernières évolutions.
+
+### Environnement de recette
+
+Une fois la "QA" installée, il faut [s'authentifier](https://help.isogeo.com/qgis/fr/usage/authentication.html) via l'application ["Plugin QGIS - Dev & Tests"](https://manage.isogeo.com/applications/0ce79b2bd56e495684c1648b8896d066).
