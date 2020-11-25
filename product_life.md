@@ -19,7 +19,7 @@ Le processus de recette est décrit [ici](http://help.isogeo.com/development-gui
 
 Dans le cas du plugin QGIS, la QA correspond à la dernière version packagée du plugin. Il s'agit d'un fichier `.zip` accessible depuis la [Pipeline Azure DevOps du plugin QGIS Isogeo](https://dev.azure.com/isogeo/Plugin%20QGIS/_build?definitionId=13). Pour y accéder :
 
-1. Se rendre dans le dernier run de la pipeline :
+1. Cliquer la ligne correspondant au dernier run de la pipeline (la première ligne du tableau):
   ![](_img_ADO_pipelie_runs.png)
 2. Accéder aux "artifacts" générés pendant ce run :
   ![](_img_ADO_pipelie_lastrun_artifacts.png)
