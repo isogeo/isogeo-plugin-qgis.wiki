@@ -13,7 +13,7 @@ Le projet ["Roadmap"](https://github.com/isogeo/isogeo-plugin-qgis/projects/1) p
 
 ### Déroulé de la recette
 
-Le processus de recette est décrit [ici](http://help.isogeo.com/development-guidelines/methodology/product_management/).
+Le processus de recette est décrit [ici](https://help.isogeo.com/development-guidelines/methodology/product_management/#recette-des-produits).
 
 ### Accéder à la "QA"
 
