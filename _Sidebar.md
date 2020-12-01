@@ -5,7 +5,7 @@
 ## Global
 
 - [Présentation et historique](history)
-- [Gestion du projet](product_life)
+- [Gestion du produit](product_life)
 
 ## Développement
 
