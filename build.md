@@ -2,7 +2,7 @@
 
 ## Build
 
-Chaque commit publié sur master ou sur une branche concernée par une pull request vers master, déclenche l'intégration continue sur Azure DevOps.
+Chaque commit publié sur `master` ou sur une branche concernée par une pull request vers `master`, déclenche l'intégration continue sur Azure DevOps.
 
 - Le fichier `azure-pipelines.yml` permet de configurer la mise en forme du code, la compilation de l'interface graphique et le packaging (via [`plugin_packager.py`](tools_dir)) dans un [pipe Azure](https://dev.azure.com/isogeo/Plugin%20QGIS/_build?definitionId=13&_a=summary).
 
@@ -23,19 +23,15 @@ Chaque commit publié sur master ou sur une branche concernée par une pull requ
 
 ## Deploy
 
-Chaque commit publié sur master et étiqueté (tagged), déclenche l'intégration et le déploiement continus depuis Azure DevOps. En plus des taches listées précédemment, le fichier `azure-pipelines.yml` permet alors la création d'une [*GitHub Release*](https://github.com/isogeo/isogeo-plugin-qgis/releases) dans ce dépôt.
+Chaque commit publié sur `master` est étiqueté (tagged), déclenche l'intégration et le déploiement continus depuis Azure DevOps. En plus des taches listées précédemment, le fichier `azure-pipelines.yml` permet alors la création d'une [*GitHub Release*](https://github.com/isogeo/isogeo-plugin-qgis/releases) dans ce dépôt.
 
 ### Packager
 
-1. merge les PR correspondantes à la nouvelle version dans master
+1. merge les PR correspondantes à la nouvelle version dans `master`
 
-2. mettre à jour la branche [releasing](https://github.com/isogeo/isogeo-plugin-qgis/tree/releasing) depuis master :
+2. créer la branche `releasing-*version*` (par exemple `releasing-3.2.0`) depuis `master` :
 
-  ```powershell
-  git merge master
-  ```
-
-3. dans la branche [releasing](https://github.com/isogeo/isogeo-plugin-qgis/tree/releasing), effectuer les tâches de la check-list ci-dessous :
+3. dans la branche `releasing-*version*`, effectuer les tâches de la check-list ci-dessous :
 
   ```markdown
   - [] vérifier les traductions
@@ -46,13 +42,13 @@ Chaque commit publié sur master et étiqueté (tagged), déclenche l'intégrati
   - [] modifier le `metadata.txt` pour indiquer la nouvelle version
   ```
 
-4. coller cette check-list dans la PR de releasing vers master
+4. coller cette check-list dans la description de la PR de `releasing-*version*` vers `master` et intituler la PR "[*version*] pre-release"
 
 5. récupérer le résultat de Packaging et tester l'installation via le zip, corriger si nécessaire
 
-6. merge la PR de releasing vers master (si possible en mode squash) en la nommant "pre-release *version*"
+6. merge la PR "[*version*] pre-release" (si possible en mode squash) en nommant le commit "bump version to 3.1.0"
 
-7. basculer dans master et taguer le commit correspondant au merge de la PR "pre-release *version*"
+7. basculer dans `master` et taguer le commit "bump version to 3.1.0" correspondant au merge de la PR "[*version*] pre-release"
 
   Commande exemple dans un terminal git, où XXXXXX est la signature (hash) du commit :
 
