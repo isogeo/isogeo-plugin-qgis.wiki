@@ -46,9 +46,9 @@ Chaque commit publié sur `master` est étiqueté (tagged), déclenche l'intégr
 
 5. récupérer le résultat de Packaging et tester l'installation via le zip, corriger si nécessaire
 
-6. merge la PR "[*version*] pre-release" (si possible en mode squash) en nommant le commit "bump version to 3.1.0"
+6. merge la PR "[*version*] pre-release" (si possible en mode squash) en nommant le commit "bump version to *version*"
 
-7. basculer dans `master` et taguer le commit "bump version to 3.1.0" correspondant au merge de la PR "[*version*] pre-release"
+7. basculer dans `master` et taguer le commit "bump version to *version*" correspondant au merge de la PR "[*version*] pre-release"
 
   Commande exemple dans un terminal git, où XXXXXX est la signature (hash) du commit :
 
