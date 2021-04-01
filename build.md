@@ -39,7 +39,7 @@ Chaque commit publié sur `master` est étiqueté (tagged), déclenche l'intégr
   - [] formater le code avec black
   - [] corriger les erreurs indiquées par l'analyse statique
   - [] vérifier le fichier `quicksearches.json` dans la version packagée dans le CI
-  - [] modifier le `metadata.txt` pour indiquer la nouvelle version
+  - [] modifier le `metadata.txt` pour indiquer la nouvelle version et mettre à jour le changelog
   ```
 
 4. coller cette check-list dans la description de la PR de `releasing-*version*` vers `master` et intituler la PR "[*version*] pre-release"
