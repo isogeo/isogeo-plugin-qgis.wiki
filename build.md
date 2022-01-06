@@ -21,11 +21,14 @@ Chaque commit publié sur `master` ou sur une branche concernée par une pull re
    - QGIS_VERSION_TAG=release-3_10
   ```
 
-## Deploy
+## Déploiement
 
-Chaque commit publié sur `master` est étiqueté (tagged), déclenche l'intégration et le déploiement continus depuis Azure DevOps. En plus des taches listées précédemment, le fichier `azure-pipelines.yml` permet alors la création d'une [*GitHub Release*](https://github.com/isogeo/isogeo-plugin-qgis/releases) dans ce dépôt.
+Chaque commit étiqueté (tagged) publié sur `master`, déclenche l'intégration et le déploiement continus depuis Azure DevOps. En plus des taches listées précédemment, le fichier `azure-pipelines.yml` permet alors la création d'une [*GitHub Release*](https://github.com/isogeo/isogeo-plugin-qgis/releases) dans ce dépôt.
 
 ### Packager
+
+
+#### Si plusieurs branches
 
 1. merge les PR correspondantes à la nouvelle version dans `master`
 
@@ -59,7 +62,39 @@ Chaque commit publié sur `master` est étiqueté (tagged), déclenche l'intégr
 
 8. récupérer dans le CI la version packagée du commit tagué
 
-### Publier
+#### Si une seule branche (intitulée `*version*`)
+
+1. dans la branche, effectuer les tâches de la check-list ci-dessous :
+
+  ```markdown
+  - [] vérifier les traductions
+  - [] vérifier que le code est nettoyé des logs de dev
+  - [] formater le code avec black
+  - [] corriger les erreurs indiquées par l'analyse statique
+  - [] vérifier le fichier `quicksearches.json` dans la version packagée dans le CI
+  - [] modifier le `metadata.txt` pour indiquer la nouvelle version et mettre à jour le changelog
+  ```
+
+2. intituler la PR "[*version*] *description*" ([par exemple](https://github.com/isogeo/isogeo-plugin-qgis/pull/390))
+
+3. merge la PR dans `master`
+
+4. récupérer le résultat de Packaging et tester l'installation via le zip, corriger si nécessaire
+
+5. basculer dans `master` modifier le fichier `metadata.txt` pour indiquer la nouvelle version et mettre à jour le *changelog*, nommer le commit "bumb version to *version*"
+
+6. taguer le commit "bump version to *version*" de l'étape précédente
+
+  Commande exemple dans un terminal git, où XXXXXX est la signature (hash) du commit :
+
+  ```powershell  
+  git tag -a 2.0.0-beta3 XXXXXXX -m "Version 2.0.0-beta3"
+  git push origin 2.0.0-beta3
+  ```
+
+8. récupérer dans le CI la version packagée du commit tagué
+
+### Mettre en prod
 
 1. se connecter avec le compte Isogeo sur le [dépôt en ligne des plugins QGIS Python](https://plugins.qgis.org/accounts/login/)
 2. se rendre dans le [dépôt du plugin Isogeo](http://plugins.qgis.org/plugins/isogeo_search_engine/)
