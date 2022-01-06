@@ -62,7 +62,7 @@ Chaque commit étiqueté (tagged) publié sur `master`, déclenche l'intégratio
 
 8. récupérer dans le CI la version packagée du commit tagué
 
-#### Si une seule branche (intitulée `*version*`)
+#### Si une seule branche (intitulée *`version`*)
 
 1. dans la branche, effectuer les tâches de la check-list ci-dessous :
 
