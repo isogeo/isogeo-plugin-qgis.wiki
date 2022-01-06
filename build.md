@@ -77,13 +77,15 @@ Chaque commit étiqueté (tagged) publié sur `master`, déclenche l'intégratio
 
 2. intituler la PR "[*version*] *description*" ([par exemple](https://github.com/isogeo/isogeo-plugin-qgis/pull/390))
 
-3. merge la PR dans `master`
+3. récupérer le résultat de packaging et tester l'installation via le zip, corriger si nécessaire
 
-4. récupérer le résultat de Packaging et tester l'installation via le zip, corriger si nécessaire
+4. merge la PR dans `master`
 
-5. basculer dans `master` modifier le fichier `metadata.txt` pour indiquer la nouvelle version et mettre à jour le *changelog*, nommer le commit "bumb version to *version*"
+5. récupérer le résultat de packaging et tester l'installation via le zip, corriger si nécessaire
 
-6. taguer le commit "bump version to *version*" de l'étape précédente
+6. basculer dans `master` modifier le fichier `metadata.txt` pour indiquer la nouvelle version et mettre à jour le *changelog*, nommer le commit "bumb version to *version*"
+
+7. taguer le commit "bump version to *version*" de l'étape précédente
 
   Commande exemple dans un terminal git, où XXXXXX est la signature (hash) du commit :
 
