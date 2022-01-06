@@ -87,12 +87,12 @@ Chaque commit étiqueté (tagged) publié sur `master`, déclenche l'intégratio
 
 7. taguer le commit "bump version to *version*" de l'étape précédente
 
-  Commande exemple dans un terminal git, où XXXXXX est la signature (hash) du commit :
+    Commande exemple dans un terminal git, où XXXXXX est la signature (hash) du commit :
 
-  ```powershell  
-  git tag -a 2.0.0-beta3 XXXXXXX -m "Version 2.0.0-beta3"
-  git push origin 2.0.0-beta3
-  ```
+    ```powershell  
+    git tag -a 2.0.0-beta3 XXXXXXX -m "Version 2.0.0-beta3"
+    git push origin 2.0.0-beta3
+    ```
 
 8. récupérer dans le CI la version packagée du commit tagué
 
