@@ -62,7 +62,7 @@ Chaque commit étiqueté (tagged) publié sur `master`, déclenche l'intégratio
 
 8. récupérer dans le CI la version packagée du commit tagué
 
-#### Si une seule branche (intitulée *`version`*)
+#### Si une seule branche :
 
 1. dans la branche, effectuer les tâches de la check-list ci-dessous :
 
@@ -81,11 +81,13 @@ Chaque commit étiqueté (tagged) publié sur `master`, déclenche l'intégratio
 
 4. merge la PR dans `master`
 
-5. récupérer le résultat de packaging et tester l'installation via le zip, corriger si nécessaire
+5. si la branche merge s'appellait *`version`*, il faudra [la supprimer](https://www.sebastien-gandossi.fr/blog/git-supprimer-une-branche-locale-ou-distante) avant de push le tag qu'on appelera également *`version`*
 
-6. basculer dans `master` modifier le fichier `metadata.txt` pour indiquer la nouvelle version et mettre à jour le *changelog*, nommer le commit "bumb version to *version*"
+6. récupérer le résultat de packaging et tester l'installation via le zip, corriger si nécessaire
 
-7. taguer le commit "bump version to *version*" de l'étape précédente
+7. basculer dans `master` modifier le fichier `metadata.txt` pour indiquer la nouvelle version et mettre à jour le *changelog*, nommer le commit "bumb version to *version*"
+
+8. taguer le commit "bump version to *version*" de l'étape précédente
 
     Commande exemple dans un terminal git, où XXXXXX est la signature (hash) du commit :
 
@@ -94,7 +96,7 @@ Chaque commit étiqueté (tagged) publié sur `master`, déclenche l'intégratio
     git push origin 2.0.0-beta3
     ```
 
-8. récupérer dans le CI la version packagée du commit tagué
+9. récupérer dans le CI la version packagée du commit tagué
 
 ### Mettre en prod
 
