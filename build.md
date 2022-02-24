@@ -34,12 +34,12 @@ Chaque commit étiqueté (tagged) publié sur `master`, déclenche l'intégratio
 
 2. dans `master`, effectuer les tâches de la check-list ci-dessous :
 
-  - [] vérifier les traductions
-  - [] vérifier que le code est nettoyé des logs de dev
-  - [] formater le code avec black
-  - [] corriger les erreurs indiquées par l'analyse statique (voir report dans la pipeline)
-  - [] modifier le `metadata.txt` pour mettre à jour le changelog
-  - [] modifier le `metadata.txt` pour indiquer la nouvelle version
+  - vérifier les traductions
+  - vérifier que le code est nettoyé des logs de dev
+  - formater le code avec black
+  - corriger les erreurs indiquées par l'analyse statique (voir report dans la pipeline)
+  - modifier le `metadata.txt` pour mettre à jour le changelog
+  - modifier le `metadata.txt` pour indiquer la nouvelle version
 
 3. récupérer le résultat de Packaging et tester l'installation via le zip, corriger si nécessaire
 
@@ -58,10 +58,10 @@ Chaque commit étiqueté (tagged) publié sur `master`, déclenche l'intégratio
 
 1. dans la branche, effectuer les tâches de la check-list ci-dessous :
 
-  - [] vérifier les traductions
-  - [] vérifier que le code est nettoyé des logs de dev
-  - [] formater le code avec black
-  - [] corriger les erreurs indiquées par l'analyse statique (voir report dans la pipeline)
+  - vérifier les traductions
+  - vérifier que le code est nettoyé des logs de dev
+  - formater le code avec black
+  - corriger les erreurs indiquées par l'analyse statique (voir report dans la pipeline)
 
 2. intituler la PR "[*version*] *description*" ([par exemple](https://github.com/isogeo/isogeo-plugin-qgis/pull/390))
 
