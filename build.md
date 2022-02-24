@@ -25,10 +25,7 @@ Chaque commit publié sur `master` ou sur une branche concernée par une pull re
 
 Chaque commit étiqueté (tagged) publié sur `master`, déclenche l'intégration et le déploiement continus depuis Azure DevOps. En plus des taches listées précédemment, le fichier `azure-pipelines.yml` permet alors la création d'une [*GitHub Release*](https://github.com/isogeo/isogeo-plugin-qgis/releases) dans ce dépôt.
 
-### Packager
-
-
-#### Si plusieurs branches de développement :
+### Si plusieurs branches de développement :
 
 1. merge les PR correspondantes à la nouvelle version dans `master`
 
@@ -45,7 +42,7 @@ Chaque commit étiqueté (tagged) publié sur `master`, déclenche l'intégratio
 
 4. dans `master` créer un tag sur le dernier commit avec le nom de la prochaine version
 
-  Commande exemple dans un terminal git, où <HASH> est le hash du commit et <VERSION> et le nom du tag:
+  Commande exemple dans un terminal git, où `<HASH>` est le hash du commit et `<VERSION>` est le nom du tag:
 
   ```powershell  
   git tag -a <VERSION> <HASH>
@@ -54,7 +51,7 @@ Chaque commit étiqueté (tagged) publié sur `master`, déclenche l'intégratio
 
 5. récupérer dans Azure DevOps la version packagée suite au push du tag dans master
 
-#### Si une seule branche de développement : 
+### Si une seule branche de développement : 
 
 1. dans la branche, effectuer les tâches de la check-list ci-dessous :
 
@@ -77,7 +74,7 @@ Chaque commit étiqueté (tagged) publié sur `master`, déclenche l'intégratio
 
 8. taguer le commit "bump version to *version*" de l'étape précédente
 
-    Commande exemple dans un terminal git, où <HASH> est le hash du commit et <VERSION> et le nom du tag (en l'occurrence *version*) : 
+    Commande exemple dans un terminal git, où `<HASH>` est le hash du commit et `<VERSION>` est le nom du tag : 
 
     ```powershell  
     git tag -a <VERSION> <HASH>
