@@ -28,52 +28,40 @@ Chaque commit étiqueté (tagged) publié sur `master`, déclenche l'intégratio
 ### Packager
 
 
-#### Si plusieurs branches
+#### Si plusieurs branches de développement :
 
 1. merge les PR correspondantes à la nouvelle version dans `master`
 
-2. créer la branche `releasing-*version*` (par exemple `releasing-3.2.0`) depuis `master` :
+2. dans `master`, effectuer les tâches de la check-list ci-dessous :
 
-3. dans la branche `releasing-*version*`, effectuer les tâches de la check-list ci-dessous :
-
-  ```markdown
   - [] vérifier les traductions
   - [] vérifier que le code est nettoyé des logs de dev
   - [] formater le code avec black
-  - [] corriger les erreurs indiquées par l'analyse statique
-  - [] vérifier le fichier `quicksearches.json` dans la version packagée dans le CI
-  - [] modifier le `metadata.txt` pour indiquer la nouvelle version et mettre à jour le changelog
-  ```
+  - [] corriger les erreurs indiquées par l'analyse statique (voir report dans la pipeline)
+  - [] modifier le `metadata.txt` pour mettre à jour le changelog
+  - [] modifier le `metadata.txt` pour indiquer la nouvelle version
 
-4. coller cette check-list dans la description de la PR de `releasing-*version*` vers `master` et intituler la PR "[*version*] pre-release"
+3. récupérer le résultat de Packaging et tester l'installation via le zip, corriger si nécessaire
 
-5. récupérer le résultat de Packaging et tester l'installation via le zip, corriger si nécessaire
+4. dans `master` créer un tag sur le dernier commit avec le nom de la prochaine version
 
-6. merge la PR "[*version*] pre-release" (si possible en mode squash) en nommant le commit "bump version to *version*"
-
-7. basculer dans `master` et taguer le commit "bump version to *version*" correspondant au merge de la PR "[*version*] pre-release"
-
-  Commande exemple dans un terminal git, où XXXXXX est la signature (hash) du commit :
+  Commande exemple dans un terminal git, où <HASH> est le hash du commit et <VERSION> et le nom du tag:
 
   ```powershell  
-  git tag -a 2.0.0-beta3 XXXXXXX -m "Version 2.0.0-beta3"
-  git push origin 2.0.0-beta3
+  git tag -a <VERSION> <HASH>
+  git push origin <VERSION>
   ```
 
-8. récupérer dans le CI la version packagée du commit tagué
+5. récupérer dans Azure DevOps la version packagée suite au push du tag dans master
 
-#### Si une seule branche :
+#### Si une seule branche de développement : 
 
 1. dans la branche, effectuer les tâches de la check-list ci-dessous :
 
-  ```markdown
   - [] vérifier les traductions
   - [] vérifier que le code est nettoyé des logs de dev
   - [] formater le code avec black
-  - [] corriger les erreurs indiquées par l'analyse statique
-  - [] vérifier le fichier `quicksearches.json` dans la version packagée dans le CI
-  - [] modifier le `metadata.txt` pour indiquer la nouvelle version et mettre à jour le changelog
-  ```
+  - [] corriger les erreurs indiquées par l'analyse statique (voir report dans la pipeline)
 
 2. intituler la PR "[*version*] *description*" ([par exemple](https://github.com/isogeo/isogeo-plugin-qgis/pull/390))
 
@@ -89,11 +77,11 @@ Chaque commit étiqueté (tagged) publié sur `master`, déclenche l'intégratio
 
 8. taguer le commit "bump version to *version*" de l'étape précédente
 
-    Commande exemple dans un terminal git, où XXXXXX est la signature (hash) du commit :
+    Commande exemple dans un terminal git, où <HASH> est le hash du commit et <VERSION> et le nom du tag (en l'occurrence *version*) : 
 
     ```powershell  
-    git tag -a 2.0.0-beta3 XXXXXXX -m "Version 2.0.0-beta3"
-    git push origin 2.0.0-beta3
+    git tag -a <VERSION> <HASH>
+    git push origin <VERSION>
     ```
 
 9. récupérer dans le CI la version packagée du commit tagué
@@ -108,3 +96,7 @@ Chaque commit étiqueté (tagged) publié sur `master`, déclenche l'intégratio
 6. cliquer sur save
 
 Attendre la confirmation par mail.
+
+### Déposer dans le Drive
+
+Placer le zip utilisé pendant la mise en prod dans le dossier OneDrive "C:\Users\<USERNAME>\ISOGEO\Development - Documents\Extensions (Dossier Produit)\QGIS\*version*".
