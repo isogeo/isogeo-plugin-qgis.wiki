@@ -24,6 +24,8 @@
 - [Build et déploiement](build)
 - [Tests](tests)
 
+## [Livraison](delivery)
+
 ## Autres
 
 - [Migration QGIS v2 --> v3](migration)
