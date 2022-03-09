@@ -96,4 +96,4 @@ Attendre la confirmation par mail.
 
 ### Déposer dans le Drive
 
-Placer le zip utilisé pendant la mise en prod dans le dossier OneDrive "C:\Users\<USERNAME>\ISOGEO\Development - Documents\Extensions (Dossier Produit)\QGIS\*version*".
+Placer le zip utilisé pendant la mise en prod dans le dossier OneDrive "C:\Users\<USERNAME>\ISOGEO\Development - Documents\Extensions (Dossier Produit)\QGIS\\*version*".
