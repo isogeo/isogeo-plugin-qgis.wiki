@@ -24,7 +24,10 @@
 - [Build et déploiement](build)
 - [Tests](tests)
 
-## [Livraison](delivery)
+## Livraison
+
+- [SAAS](delivery_saas.md)
+- [on-premises](delivery_onpremises.md)
 
 ## Autres
 
