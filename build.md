@@ -122,11 +122,11 @@ Il faut donc créer un tag dans master pour "publier" sur GitHub.
 
 4. merge la PR dans `master`
 
-5. si la branche merge s'appellait *`version`*, il faudra [la supprimer en local](https://www.sebastien-gandossi.fr/blog/git-supprimer-une-branche-locale-ou-distante) avant de push le tag qu'on appellera également *`version`*
+5. récupérer le résultat de packaging et tester l'installation via le zip, corriger dans `master` si nécessaire
 
-6. récupérer le résultat de packaging et tester l'installation via le zip, corriger dans `master` si nécessaire
+6. basculer dans `master` pour modifier le fichier `version.json`
 
-7. basculer dans `master` pour modifier le fichier `version.json`
+7. si la branche merge s'appellait *`version`*, il faudra [la supprimer en local](https://www.sebastien-gandossi.fr/blog/git-supprimer-une-branche-locale-ou-distante) avant de push le tag qu'on appellera également *`version`*
    
 8. toujours dans `master` modifier le fichier `metadata.txt` pour indiquer la nouvelle version et mettre à jour le *changelog*, nommer le commit "bumb version to *version*"
 
