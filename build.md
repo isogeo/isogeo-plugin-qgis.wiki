@@ -141,7 +141,7 @@ Il faut donc créer un tag dans master pour "publier" sur GitHub.
 
 ### Releasing
 
-1. récupérer dans la pipeline Azure DevOps la version packagée lors du *run* déclenché suite au push du tag dans master, il s'agit de l'archive `isogeo_search_engine.zip` présente dans l'*artifact* "PACKAGED_..."
+1. récupérer dans la pipeline Azure DevOps la version packagée lors du *run* déclenché suite au push du tag dans master, il s'agit de l'archive `isogeo_search_engine.zip` présente dans l'*artifact* "PACKAGED_*version*_..."
 2. se connecter avec le compte Isogeo sur le [dépôt en ligne des plugins QGIS Python](https://plugins.qgis.org/accounts/login/)
 3. se rendre dans le [dépôt du plugin Isogeo](http://plugins.qgis.org/plugins/isogeo_search_engine/)
 4. Manage > Add version > indiquer l'emplacement du zip packagé (récupéré pendant la dernière étape du packaging)
