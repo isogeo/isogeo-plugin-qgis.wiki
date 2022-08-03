@@ -122,7 +122,7 @@ Il faut donc créer un tag dans master pour "publier" sur GitHub.
 
 4. merge la PR dans `master`
 
-5. si la branche merge s'appellait *`version`*, il faudra [la supprimer](https://www.sebastien-gandossi.fr/blog/git-supprimer-une-branche-locale-ou-distante) avant de push le tag qu'on appelera également *`version`*
+5. si la branche merge s'appellait *`version`*, il faudra [la supprimer en local](https://www.sebastien-gandossi.fr/blog/git-supprimer-une-branche-locale-ou-distante) avant de push le tag qu'on appellera également *`version`*
 
 6. récupérer le résultat de packaging et tester l'installation via le zip, corriger dans `master` si nécessaire
 
