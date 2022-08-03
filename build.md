@@ -48,7 +48,28 @@ Il faut donc créer un tag dans master pour "publier" sur GitHub.
 
   * vérifier les traductions
   * vérifier que le code est nettoyé des logs de dev
-  * formater le code avec black
+  * formater le code avec `black` en utilisant les commandes suivantes :
+
+    ```powershell
+    python -m black --target-version=py37 --line-length 100 .\isogeo.py
+    ```
+
+    ```powershell
+    python -m black --target-version=py37 --line-length 100 .\modules
+    ```
+
+    ```powershell
+    python -m black --target-version=py37 --line-length 100 .\tools
+    ```
+
+    ```powershell
+    python -m black --target-version=py37 --line-length 100 .\tests
+    ```
+
+    ```powershell
+    python -m black --target-version=py37 --line-length 100 .\ui
+    ```
+
   * corriger les erreurs indiquées par l'analyse statique (voir report dans la pipeline)
   * modifier le `metadata.txt` pour mettre à jour le changelog
   * modifier le `metadata.txt` pour indiquer la nouvelle version
@@ -71,7 +92,28 @@ Il faut donc créer un tag dans master pour "publier" sur GitHub.
 
   * vérifier les traductions
   * vérifier que le code est nettoyé des logs de dev
-  * formater le code avec black
+  * formater le code avec `black` en utilisant les commandes suivantes :
+
+    ```powershell
+    python -m black --target-version=py37 --line-length 100 .\isogeo.py
+    ```
+
+    ```powershell
+    python -m black --target-version=py37 --line-length 100 .\modules
+    ```
+
+    ```powershell
+    python -m black --target-version=py37 --line-length 100 .\tools
+    ```
+
+    ```powershell
+    python -m black --target-version=py37 --line-length 100 .\tests
+    ```
+
+    ```powershell
+    python -m black --target-version=py37 --line-length 100 .\ui
+    ```
+
   * corriger les erreurs indiquées par l'analyse statique (voir report dans la pipeline)
 
 2. intituler la PR "[*version*] *description*" ([par exemple](https://github.com/isogeo/isogeo-plugin-qgis/pull/390))
