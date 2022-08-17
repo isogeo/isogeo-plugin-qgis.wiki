@@ -26,8 +26,8 @@
 
 ## Livraison
 
-- [SAAS](delivery_saas.md)
-- [on-premises](delivery_onpremises.md)
+- [SAAS](delivery_saas)
+- [on-premises](delivery_onpremises)
 
 ## Autres
 
