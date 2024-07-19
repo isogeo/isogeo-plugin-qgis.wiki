@@ -46,7 +46,7 @@ Il faut donc créer un tag dans master pour "publier" sur GitHub.
 
       * lancer la commande suivante pour mettre à jour les fichiers `i18n\*.ts` :
 
-          ```cmd
+          ```powershell
           pylupdate5 -noobsolete -verbose isogeo_search_engine.pro
           ```
 
@@ -54,9 +54,15 @@ Il faut donc créer un tag dans master pour "publier" sur GitHub.
 
       * lancer la commande suivante (dans l'environnement virtuel) pour compiler le fichier `i18n\isogeo_search_engine_fr.ts` et mettre à jour le fichier `i18n\isogeo_search_engine_fr.qm`
 
-          ```cmd
+          ```powershell
           qt5-tools lrelease .\i18n\isogeo_search_engine_fr.ts
           ```
+
+  * compiler les ressources graphiques :
+
+    ```powershell
+    pyrcc5 resources.qrc -o resources_rc.py
+    ```
 
   * vérifier que le code est nettoyé des logs de dev
 
