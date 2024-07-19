@@ -69,15 +69,15 @@ Il faut donc créer un tag dans master pour "publier" sur GitHub.
   * formater le code avec `black` en utilisant les commandes suivantes :
 
     ```powershell
-    python -m black --target-version=py39 --line-length 100 .\isogeo.py
+    python -m black --target-version=py39 --line-length 120 .\isogeo.py
     ```
 
     ```powershell
-    python -m black --target-version=py39 --line-length 100 .\modules
+    python -m black --target-version=py39 --line-length 120 .\modules
     ```
 
     ```powershell
-    python -m black --target-version=py39 --line-length 100 .\ui
+    python -m black --target-version=py39 --line-length 120 .\ui
     ```
 
   * corriger les erreurs indiquées par l'analyse statique (voir report dans la pipeline)
