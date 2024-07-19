@@ -42,45 +42,45 @@ Il faut donc créer un tag dans master pour "publier" sur GitHub.
 
 1. dans la branche de développement, effectuer les tâches suivantes :
 
-  * mettre à jour les traductions :
+    * mettre à jour les traductions :
 
-      * lancer la commande suivante pour mettre à jour les fichiers `i18n\*.ts` :
+        * lancer la commande suivante pour mettre à jour les fichiers `i18n\*.ts` :
 
-          ```powershell
-          pylupdate5 -noobsolete -verbose isogeo_search_engine.pro
-          ```
+            ```powershell
+            pylupdate5 -noobsolete -verbose isogeo_search_engine.pro
+            ```
 
-      * ouvrir le fichier `i18n\isogeo_search_engine_fr.ts` dans Qt Linguist et faire les modifications nécessaires avant d'enregistrer le fichier.
+        * ouvrir le fichier `i18n\isogeo_search_engine_fr.ts` dans Qt Linguist et faire les modifications nécessaires avant d'enregistrer le fichier.
 
-      * lancer la commande suivante (dans l'environnement virtuel) pour compiler le fichier `i18n\isogeo_search_engine_fr.ts` et mettre à jour le fichier `i18n\isogeo_search_engine_fr.qm`
+        * lancer la commande suivante (dans l'environnement virtuel) pour compiler le fichier `i18n\isogeo_search_engine_fr.ts` et mettre à jour le fichier `i18n\isogeo_search_engine_fr.qm`
 
-          ```powershell
-          qt5-tools lrelease .\i18n\isogeo_search_engine_fr.ts
-          ```
+            ```powershell
+            qt5-tools lrelease .\i18n\isogeo_search_engine_fr.ts
+            ```
 
-  * compiler les ressources graphiques :
+    * compiler les ressources graphiques :
 
-    ```powershell
-    pyrcc5 resources.qrc -o resources_rc.py
-    ```
+      ```powershell
+      pyrcc5 resources.qrc -o resources_rc.py
+      ```
 
-  * vérifier que le code est nettoyé des logs de dev
+    * vérifier que le code est nettoyé des logs de dev
 
-  * formater le code avec `black` en utilisant les commandes suivantes :
+    * formater le code avec `black` en utilisant les commandes suivantes :
 
-    ```powershell
-    python -m black --target-version=py39 --line-length 120 .\isogeo.py
-    ```
+      ```powershell
+      python -m black --target-version=py39 --line-length 120 .\isogeo.py
+      ```
 
-    ```powershell
-    python -m black --target-version=py39 --line-length 120 .\modules
-    ```
+      ```powershell
+      python -m black --target-version=py39 --line-length 120 .\modules
+      ```
 
-    ```powershell
-    python -m black --target-version=py39 --line-length 120 .\ui
-    ```
+      ```powershell
+      python -m black --target-version=py39 --line-length 120 .\ui
+      ```
 
-  * corriger les erreurs indiquées par l'analyse statique (voir report dans la pipeline)
+    * corriger les erreurs indiquées par l'analyse statique (voir report dans la pipeline)
 
 2. intituler la PR "[*version*] *description*" ([par exemple](https://github.com/isogeo/isogeo-plugin-qgis/pull/390))
 
@@ -96,9 +96,9 @@ Il faut donc créer un tag dans master pour "publier" sur GitHub.
    
 8. toujours dans `master` modifier le fichier `metadata.txt` pour :
 
-  * indiquer la nouvelle version
-  * mettre à jour le *changelog*
-  * mettre à jour le flag `experimental` si nécessaire
+    * indiquer la nouvelle version
+    * mettre à jour le *changelog*
+    * mettre à jour le flag `experimental` si nécessaire
 
 9. nommer le *commit* de modification du fichier `metadata.txt` "bumb version to *version*"
 
