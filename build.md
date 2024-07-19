@@ -40,78 +40,38 @@ Il faut donc créer un tag dans master pour "publier" sur GitHub.
 
 ### pré-releasing
 
-#### Si plusieurs branches de développement :
+1. dans la branche de développement, effectuer les tâches suivantes :
 
-1. merge les PR correspondantes à la nouvelle version dans `master`
+  * mettre à jour les traductions :
 
-2. dans `master`, effectuer les tâches suivantes :
+      * lancer la commande suivante pour mettre à jour les fichiers `i18n\*.ts` :
 
-  * vérifier les traductions
+          ```cmd
+          pylupdate5 -noobsolete -verbose isogeo_search_engine.pro
+          ```
+
+      * ouvrir le fichier `i18n\isogeo_search_engine_fr.ts` dans Qt Linguist et faire les modifications nécessaires avant d'enregistrer le fichier.
+
+      * lancer la commande suivante (dans l'environnement virtuel) pour compiler le fichier `i18n\isogeo_search_engine_fr.ts` et mettre à jour le fichier `i18n\isogeo_search_engine_fr.qm`
+
+          ```cmd
+          qt5-tools lrelease .\i18n\isogeo_search_engine_fr.ts
+          ```
+
   * vérifier que le code est nettoyé des logs de dev
+
   * formater le code avec `black` en utilisant les commandes suivantes :
 
     ```powershell
-    python -m black --target-version=py37 --line-length 100 .\isogeo.py
+    python -m black --target-version=py39 --line-length 100 .\isogeo.py
     ```
 
     ```powershell
-    python -m black --target-version=py37 --line-length 100 .\modules
+    python -m black --target-version=py39 --line-length 100 .\modules
     ```
 
     ```powershell
-    python -m black --target-version=py37 --line-length 100 .\tools
-    ```
-
-    ```powershell
-    python -m black --target-version=py37 --line-length 100 .\tests
-    ```
-
-    ```powershell
-    python -m black --target-version=py37 --line-length 100 .\ui
-    ```
-
-  * corriger les erreurs indiquées par l'analyse statique (voir report dans la pipeline)
-  * modifier le `metadata.txt` pour mettre à jour le changelog
-  * modifier le `metadata.txt` pour indiquer la nouvelle version
-  * modifier le `version.json`
-
-3. récupérer le résultat de Packaging et tester l'installation via le zip, corriger si nécessaire
-
-4. dans `master` créer un tag sur le dernier commit avec le nom de la prochaine version
-
-  Commande exemple dans un terminal git, où `<HASH>` est le hash du commit et `<VERSION>` est le nom du tag:
-
-  ```powershell  
-  git tag -a <VERSION> <HASH>
-  git push origin <VERSION>
-  ```
-
-#### Si une seule branche de développement :
-
-1. dans la branche, effectuer les tâches suivantes :
-
-  * vérifier les traductions
-  * vérifier que le code est nettoyé des logs de dev
-  * formater le code avec `black` en utilisant les commandes suivantes :
-
-    ```powershell
-    python -m black --target-version=py37 --line-length 100 .\isogeo.py
-    ```
-
-    ```powershell
-    python -m black --target-version=py37 --line-length 100 .\modules
-    ```
-
-    ```powershell
-    python -m black --target-version=py37 --line-length 100 .\tools
-    ```
-
-    ```powershell
-    python -m black --target-version=py37 --line-length 100 .\tests
-    ```
-
-    ```powershell
-    python -m black --target-version=py37 --line-length 100 .\ui
+    python -m black --target-version=py39 --line-length 100 .\ui
     ```
 
   * corriger les erreurs indiquées par l'analyse statique (voir report dans la pipeline)
@@ -128,11 +88,17 @@ Il faut donc créer un tag dans master pour "publier" sur GitHub.
 
 7. basculer dans `master` pour modifier le fichier `version.json`
    
-8. toujours dans `master` modifier le fichier `metadata.txt` pour indiquer la nouvelle version et mettre à jour le *changelog*, nommer le commit "bumb version to *version*"
+8. toujours dans `master` modifier le fichier `metadata.txt` pour :
 
-9.  taguer le commit "bump version to *version*" de l'étape précédente
+  * indiquer la nouvelle version
+  * mettre à jour le *changelog*
+  * mettre à jour le flag `experimental` si nécessaire
 
-    Commande exemple dans un terminal git, où `<HASH>` est le hash du commit et `<VERSION>` est le nom du tag :
+9. nommer le *commit* de modification du fichier `metadata.txt` "bumb version to *version*"
+
+10. taguer le *commit* "bump version to *version*" de l'étape précédente
+
+    Commande exemple dans un terminal git, où `<HASH>` est le *hash* du *commit* et `<VERSION>` est le nom du tag :
 
     ```powershell  
     git tag -a <VERSION> <HASH>
@@ -141,13 +107,13 @@ Il faut donc créer un tag dans master pour "publier" sur GitHub.
 
 ### Releasing
 
-1. récupérer dans la pipeline Azure DevOps la version packagée lors du *run* déclenché suite au push du tag dans master, il s'agit de l'archive `isogeo_search_engine.zip` présente dans l'*artifact* "PACKAGED_*version*_..."
+1. récupérer dans la pipeline Azure DevOps la version packagée lors du *run* déclenché suite au *push* du *tag* dans `master`, il s'agit de l'archive `isogeo_search_engine.zip` présente dans l'*artifact* "PACKAGED_*version*_..."
 2. se connecter avec le compte Isogeo sur le [dépôt en ligne des plugins QGIS Python](https://plugins.qgis.org/accounts/login/)
 3. se rendre dans le [dépôt du plugin Isogeo](http://plugins.qgis.org/plugins/isogeo_search_engine/)
 4. Manage > Add version > indiquer l'emplacement du zip packagé (récupéré pendant la dernière étape du packaging)
 5. cocher la case "Experimental flag" s'il s'agit d'une beta
 6. mettre le lien vers la release correspondante dans le changelog
-7. cliquer sur save
+7. cliquer sur *save*
 
 Attendre la confirmation par mail.
 
