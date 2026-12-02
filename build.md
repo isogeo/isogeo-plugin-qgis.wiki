@@ -42,7 +42,9 @@ Il faut donc créer un tag dans master pour "publier" sur GitHub.
 
 1. dans la branche de développement, effectuer les tâches suivantes :
 
-    * mettre à jour les traductions :
+    > La pipeline Azure DevOps (`azure-pipelines.yml`) recompile elle-même les traductions (`pylupdate5` puis `lrelease` pour les 4 langues) et les ressources graphiques (`pyrcc5`, avec la correction de l'import) avant chaque packaging : le zip publié ne dépend pas des fichiers compilés en local. Les deux tâches ci-dessous ne servent qu'à garder à jour les fichiers versionnés, utilisés quand on lance le plugin depuis le dépôt (développement, recette automatisée). Elles ne sont à faire que dans les cas indiqués.
+
+    * mettre à jour les traductions, **uniquement si des chaînes traduisibles ont été ajoutées ou modifiées** (`self.tr("...")` dans le code Python, textes des fichiers `.ui`) :
 
         * lancer la commande suivante pour mettre à jour les fichiers `i18n\*.ts` :
 
@@ -50,19 +52,32 @@ Il faut donc créer un tag dans master pour "publier" sur GitHub.
             pylupdate5 -noobsolete -verbose isogeo_search_engine.pro
             ```
 
-        * ouvrir le fichier `i18n\isogeo_search_engine_fr.ts` dans Qt Linguist et faire les modifications nécessaires avant d'enregistrer le fichier.
+            Si la sortie indique `0 new` pour chaque langue, il n'y a rien à traduire : les fichiers `.ts` ne changent alors que par des numéros de lignes, on peut annuler ces modifications (`git restore i18n`) et passer à la suite.
 
-        * lancer la commande suivante (dans l'environnement virtuel) pour compiler le fichier `i18n\isogeo_search_engine_fr.ts` et mettre à jour le fichier `i18n\isogeo_search_engine_fr.qm`
+        * ouvrir chacun des fichiers `i18n\isogeo_search_engine_*.ts` (fr, en, es, pt_BR) dans Qt Linguist, traduire les nouvelles chaînes et enregistrer.
+
+        * compiler les 4 fichiers `.ts` en `.qm` (dans l'environnement virtuel) :
 
             ```powershell
             qt5-tools lrelease .\i18n\isogeo_search_engine_fr.ts
+            qt5-tools lrelease .\i18n\isogeo_search_engine_en.ts
+            qt5-tools lrelease .\i18n\isogeo_search_engine_es.ts
+            qt5-tools lrelease .\i18n\isogeo_search_engine_pt_BR.ts
             ```
 
-    * compiler les ressources graphiques :
+        * commiter les fichiers `.ts` et `.qm` modifiés.
 
-      ```powershell
-      pyrcc5 resources.qrc -o resources_rc.py
-      ```
+    * compiler les ressources graphiques, **uniquement si `resources.qrc` ou une image du dossier `resources/` a changé** :
+
+        * lancer la commande suivante :
+
+            ```powershell
+            pyrcc5 resources.qrc -o resources_rc.py
+            ```
+
+        * remplacer la ligne 9 de `resources_rc.py`, `from PyQt5 import QtCore`, par `from qgis.PyQt import QtCore` (sans cette correction, le plugin ne se charge pas sous QGIS 4), sans rien modifier d'autre dans ce fichier, puis le commiter.
+
+        Sans changement des ressources, `pyrcc5` produit un fichier qui diffère de la version versionnée (ordre des données, import de la ligne 9) sans rien apporter : ne pas le commiter, l'annuler avec `git restore resources_rc.py`.
 
     * vérifier que le code est nettoyé des logs de dev
 
