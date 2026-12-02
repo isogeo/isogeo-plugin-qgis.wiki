@@ -83,10 +83,10 @@ Il faut donc créer un tag dans master pour "publier" sur GitHub.
 
     * vérifier que le code est nettoyé des logs de dev
 
-    * formater avec `black` les fichiers Python modifiés, avec la configuration du projet (Python 3.7, 100 colonnes). La pipeline ne reformate plus le code : ce qui est commité est exactement ce qui est livré. Se limiter aux fichiers modifiés évite de reformater tout le dépôt :
+    * formater avec `black` les fichiers Python modifiés, avec la configuration du projet (Python 3.7, 150 colonnes). La pipeline ne reformate plus le code : ce qui est commité est exactement ce qui est livré. Se limiter aux fichiers modifiés évite de reformater tout le dépôt :
 
       ```powershell
-      python -m black --target-version=py37 --line-length 100 <fichiers modifiés>
+      python -m black --target-version=py37 --line-length 150 <fichiers modifiés>
       ```
 
     * corriger les erreurs indiquées par l'analyse statique (voir report dans la pipeline)
