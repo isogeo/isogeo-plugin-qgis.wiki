@@ -6,15 +6,17 @@
 
 Chaque commit publié sur `master` ou sur une branche concernée par une pull request vers `master`, déclenche un *run* de la [pipeline Azure DevOps](https://dev.azure.com/isogeo/Plugin%20QGIS/_build?definitionId=13&_a=summary) comprennant :
 
-* la mise en forme du code
+* l'analyse statique du code (flake8)
 * la compilation de l'interface graphique
 * le packaging (via [`plugin_packager.py`](tools_dir))
+
+La pipeline ne reformate pas le code : le zip contient les fichiers Python tels qu'ils sont dans le dépôt.
 
 ### Tag dans `master`
 
 Chaque commit étiqueté (tagged) publié sur `master`, déclenche un *run* de la [pipeline Azure DevOps](https://dev.azure.com/isogeo/Plugin%20QGIS/_build?definitionId=13&_a=summary) comprennant :
 
-* la mise en forme du code
+* l'analyse statique du code (flake8)
 * la compilation de l'interface graphique
 * le packaging (via [`plugin_packager.py`](tools_dir))
 * la création d'une GitHub Release
@@ -81,21 +83,21 @@ Il faut donc créer un tag dans master pour "publier" sur GitHub.
 
     * vérifier que le code est nettoyé des logs de dev
 
-    * formater le code avec `black` en utilisant les commandes suivantes :
+    * formater avec `black` les fichiers Python modifiés, avec la configuration du projet (Python 3.7, 100 colonnes). La pipeline ne reformate plus le code : ce qui est commité est exactement ce qui est livré. Se limiter aux fichiers modifiés évite de reformater tout le dépôt :
 
       ```powershell
-      python -m black --target-version=py39 --line-length 120 .\isogeo.py
-      ```
-
-      ```powershell
-      python -m black --target-version=py39 --line-length 120 .\modules
-      ```
-
-      ```powershell
-      python -m black --target-version=py39 --line-length 120 .\ui
+      python -m black --target-version=py37 --line-length 100 <fichiers modifiés>
       ```
 
     * corriger les erreurs indiquées par l'analyse statique (voir report dans la pipeline)
+
+    * vérifier que la version passera le scan de sécurité de plugins.qgis.org, qui bloque une version dès qu'il trouve un seul problème bandit ou detect-secrets dans le zip. Le script suivant construit le zip comme la pipeline et le scanne avec les règles actives du site ; il doit afficher `PASSED` :
+
+      ```powershell
+      .venv\Scripts\python.exe tools\qgis_security_scan.py
+      ```
+
+      Il nécessite `bandit` et `detect-secrets` dans l'environnement virtuel (`python -m pip install bandit detect-secrets`). Pour un faux positif, ajouter `# nosec <ID>` (bandit) ou `# pragma: allowlist secret` (detect-secrets) sur la ligne signalée, puis relancer le script.
 
 2. intituler la PR "[*version*] *description*" ([par exemple](https://github.com/isogeo/isogeo-plugin-qgis/pull/390))
 
